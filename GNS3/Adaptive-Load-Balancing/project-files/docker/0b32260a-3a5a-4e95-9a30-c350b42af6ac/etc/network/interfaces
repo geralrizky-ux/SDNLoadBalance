@@ -1,0 +1,18 @@
+#
+# This is a sample network config, please uncomment lines to configure the network
+#
+
+# Uncomment this line to load custom interface files
+# source /etc/network/interfaces.d/*
+
+# Static config for eth0
+ auto eth0
+ iface eth0 inet static
+	address 10.0.0.1
+	netmask 255.255.255.0
+	
+
+# DHCP config for eth0
+#auto eth0
+#iface eth0 inet dhcp
+#	hostname Linux-Host-iperf3-1

@@ -1,0 +1,21 @@
+2026-12-08T14:38:20.147Z HYPERVISOR: Release 0.2.25-amd64/Linux (tag 2023010200)
+2026-12-08T14:38:20.147Z HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 58345.
+2026-12-08T14:38:20.213Z HYPERVISOR: exec_cmd: hypervisor version 
+2026-12-08T14:38:20.214Z HYPERVISOR: exec_cmd: hypervisor working_dir /home/vboxuser/GNS3/projects/Adaptive-Load-Balancing/project-files/dynamips 
+2026-12-08T14:38:20.214Z GENERAL: working_dir=/home/vboxuser/GNS3/projects/Adaptive-Load-Balancing/project-files/dynamips
+2026-12-08T14:38:20.215Z HYPERVISOR: exec_cmd: ethsw create Management-SW 
+2026-12-08T14:38:20.542Z HYPERVISOR: exec_cmd: nio create_udp udp-cad8c155-2cbe-4bbe-86f6-7d12fa5dcc06 10017 127.0.0.1 10016 
+2026-12-08T14:38:20.543Z HYPERVISOR: exec_cmd: ethsw add_nio Management-SW udp-cad8c155-2cbe-4bbe-86f6-7d12fa5dcc06 
+2026-12-08T14:38:20.559Z HYPERVISOR: exec_cmd: ethsw set_access_port Management-SW udp-cad8c155-2cbe-4bbe-86f6-7d12fa5dcc06 1 
+2026-12-08T14:38:20.593Z HYPERVISOR: exec_cmd: nio create_udp udp-2da95b24-1033-4215-ac8e-e04b867eee20 10018 127.0.0.1 10019 
+2026-12-08T14:38:20.593Z HYPERVISOR: exec_cmd: ethsw add_nio Management-SW udp-2da95b24-1033-4215-ac8e-e04b867eee20 
+2026-12-08T14:38:20.599Z HYPERVISOR: exec_cmd: ethsw set_access_port Management-SW udp-2da95b24-1033-4215-ac8e-e04b867eee20 1 
+2026-12-08T14:38:20.640Z HYPERVISOR: exec_cmd: nio create_udp udp-4788ea12-17b7-48a2-8f48-45af2d9c25ef 10020 127.0.0.1 10021 
+2026-12-08T14:38:20.640Z HYPERVISOR: exec_cmd: ethsw add_nio Management-SW udp-4788ea12-17b7-48a2-8f48-45af2d9c25ef 
+2026-12-08T14:38:20.660Z HYPERVISOR: exec_cmd: ethsw set_access_port Management-SW udp-4788ea12-17b7-48a2-8f48-45af2d9c25ef 1 
+2026-12-08T14:38:20.704Z HYPERVISOR: exec_cmd: nio create_udp udp-8553ef36-5eff-44b3-80a0-4ba4b8735939 10022 127.0.0.1 10023 
+2026-12-08T14:38:20.705Z HYPERVISOR: exec_cmd: ethsw add_nio Management-SW udp-8553ef36-5eff-44b3-80a0-4ba4b8735939 
+2026-12-08T14:38:20.721Z HYPERVISOR: exec_cmd: ethsw set_access_port Management-SW udp-8553ef36-5eff-44b3-80a0-4ba4b8735939 1 
+2026-12-08T14:38:20.763Z HYPERVISOR: exec_cmd: nio create_udp udp-2f8cacac-818a-46fd-9579-c71c819b0128 10024 127.0.0.1 10025 
+2026-12-08T14:38:20.763Z HYPERVISOR: exec_cmd: ethsw add_nio Management-SW udp-2f8cacac-818a-46fd-9579-c71c819b0128 
+2026-12-08T14:38:20.782Z HYPERVISOR: exec_cmd: ethsw set_access_port Management-SW udp-2f8cacac-818a-46fd-9579-c71c819b0128 1 
