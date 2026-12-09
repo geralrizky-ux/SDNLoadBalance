@@ -1,0 +1,65 @@
+Timestamp:
+2026-12-05T11:17:37.092151013+0000
+
+S2 eth2:
+19: eth2: <BROADCAST,MULTICAST,PROMISC> mtu 1500 qdisc tbf state DOWN mode DEFAULT group default qlen 1000\    link/ether 02:42:39:f8:13:02 brd ff:ff:ff:ff:ff:ff
+
+S2 OpenFlow:
+OFPT_FEATURES_REPLY (OF1.3) (xid=0x2): dpid:00006a78e4b45c44
+n_tables:254, n_buffers:0
+capabilities: FLOW_STATS TABLE_STATS PORT_STATS GROUP_STATS QUEUE_STATS
+OFPST_PORT_DESC reply (OF1.3) (xid=0x3):
+ 1(eth1): addr:02:42:39:f8:13:01
+     config:     0
+     state:      LIVE
+     current:    10GB-FD COPPER
+     speed: 10000 Mbps now, 0 Mbps max
+ 2(eth2): addr:02:42:39:f8:13:02
+     config:     PORT_DOWN
+     state:      LINK_DOWN
+     current:    10GB-FD COPPER
+     speed: 10000 Mbps now, 0 Mbps max
+ 3(eth3): addr:02:42:39:f8:13:03
+     config:     0
+     state:      LIVE
+     current:    10GB-FD COPPER
+     speed: 10000 Mbps now, 0 Mbps max
+ LOCAL(br0): addr:6a:78:e4:b4:5c:44
+     config:     0
+     state:      LIVE
+     current:    10GB-FD COPPER
+     speed: 10000 Mbps now, 0 Mbps max
+OFPT_GET_CONFIG_REPLY (OF1.3) (xid=0x5): frags=normal miss_send_len=0
+
+S4 OpenFlow:
+OFPT_FEATURES_REPLY (OF1.3) (xid=0x2): dpid:00003e0bc652a744
+n_tables:254, n_buffers:0
+capabilities: FLOW_STATS TABLE_STATS PORT_STATS GROUP_STATS QUEUE_STATS
+OFPST_PORT_DESC reply (OF1.3) (xid=0x3):
+ 1(eth1): addr:02:42:b9:c5:f4:01
+     config:     0
+     state:      LIVE
+     current:    10GB-FD COPPER
+     speed: 10000 Mbps now, 0 Mbps max
+ 2(eth2): addr:02:42:b9:c5:f4:02
+     config:     0
+     state:      LIVE
+     current:    10GB-FD COPPER
+     speed: 10000 Mbps now, 0 Mbps max
+ 3(eth3): addr:02:42:b9:c5:f4:03
+     config:     0
+     state:      LIVE
+     current:    10GB-FD COPPER
+     speed: 10000 Mbps now, 0 Mbps max
+ LOCAL(br0): addr:3e:0b:c6:52:a7:44
+     config:     0
+     state:      LIVE
+     current:    10GB-FD COPPER
+     speed: 10000 Mbps now, 0 Mbps max
+OFPT_GET_CONFIG_REPLY (OF1.3) (xid=0x5): frags=normal miss_send_len=0
+
+Path B S3 eth2:
+up
+
+Path B S4 eth2:
+up

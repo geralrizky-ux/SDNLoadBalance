@@ -1,0 +1,9 @@
+=== PATH A / S2 eth2 ===
+qdisc tbf 8001: root refcnt 2 rate 50Mbit burst 128Kb lat 50ms 
+ Sent 7751694460 bytes 5170033 pkt (dropped 0, overlimits 1964792 requeues 0) 
+ backlog 0b 0p requeues 0
+
+=== PATH B / S3 eth2 ===
+qdisc tbf 8002: root refcnt 2 rate 100Mbit burst 256Kb lat 50ms 
+ Sent 824421506 bytes 547365 pkt (dropped 0, overlimits 18643 requeues 0) 
+ backlog 0b 0p requeues 0

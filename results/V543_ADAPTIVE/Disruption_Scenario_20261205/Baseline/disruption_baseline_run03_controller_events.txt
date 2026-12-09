@@ -1,0 +1,1072 @@
+BASELINE_STATIC_SELECT direction=forward path=A
+FLOW_PATH_PIN direction=forward path=A src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None
+FLOW_INSTALL dpid=00003e0bc652a744 in=1 out=3
+FLOW_INSTALL dpid=00006a78e4b45c44 in=1 out=2
+FLOW_INSTALL dpid=00005e8ad40ab841 in=3 out=1
+PACKET_FORWARD path=A direction=forward dpid=00005e8ad40ab841 in=3 out=1
+BASELINE_STATIC_SELECT direction=reverse path=A
+FLOW_PATH_PIN direction=reverse path=A src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None
+FLOW_INSTALL dpid=00005e8ad40ab841 in=1 out=3
+FLOW_INSTALL dpid=00006a78e4b45c44 in=2 out=1
+FLOW_INSTALL dpid=00003e0bc652a744 in=3 out=1
+PACKET_FORWARD path=A direction=reverse dpid=00003e0bc652a744 in=3 out=1
+BASELINE_STATIC_SELECT direction=forward path=A
+FLOW_PATH_PIN direction=forward path=A src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201
+FLOW_INSTALL dpid=00003e0bc652a744 in=1 out=3
+FLOW_INSTALL dpid=00006a78e4b45c44 in=1 out=2
+FLOW_INSTALL dpid=00005e8ad40ab841 in=3 out=1
+PACKET_FORWARD path=A direction=forward dpid=00005e8ad40ab841 in=3 out=1
+BASELINE_STATIC_SELECT direction=reverse path=A
+FLOW_PATH_PIN direction=reverse path=A src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560
+FLOW_INSTALL dpid=00005e8ad40ab841 in=1 out=3
+FLOW_INSTALL dpid=00006a78e4b45c44 in=2 out=1
+FLOW_INSTALL dpid=00003e0bc652a744 in=3 out=1
+PACKET_FORWARD path=A direction=reverse dpid=00003e0bc652a744 in=3 out=1
+FLOW_INSTALL dpid=00005e8ad40ab841 in=1 out=3
+FLOW_INSTALL dpid=00006a78e4b45c44 in=2 out=1
+FLOW_INSTALL dpid=00003e0bc652a744 in=3 out=1
+PACKET_FORWARD path=A direction=reverse dpid=00003e0bc652a744 in=3 out=1
+FLOW_INSTALL dpid=00005e8ad40ab841 in=1 out=3
+FLOW_INSTALL dpid=00006a78e4b45c44 in=2 out=1
+FLOW_INSTALL dpid=00003e0bc652a744 in=3 out=1
+PACKET_FORWARD path=A direction=reverse dpid=00003e0bc652a744 in=3 out=1
+BASELINE_STATIC_SELECT direction=forward path=A
+FLOW_PATH_PIN direction=forward path=A src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201
+FLOW_INSTALL dpid=00003e0bc652a744 in=1 out=3
+FLOW_INSTALL dpid=00006a78e4b45c44 in=1 out=2
+FLOW_INSTALL dpid=00005e8ad40ab841 in=3 out=1
+PACKET_FORWARD path=A direction=forward dpid=00005e8ad40ab841 in=3 out=1
+BASELINE_STATIC_SELECT direction=reverse path=A
+FLOW_PATH_PIN direction=reverse path=A src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562
+FLOW_INSTALL dpid=00005e8ad40ab841 in=1 out=3
+FLOW_INSTALL dpid=00006a78e4b45c44 in=2 out=1
+FLOW_INSTALL dpid=00003e0bc652a744 in=3 out=1
+PACKET_FORWARD path=A direction=reverse dpid=00003e0bc652a744 in=3 out=1
+FLOW_INSTALL dpid=00005e8ad40ab841 in=1 out=3
+FLOW_INSTALL dpid=00006a78e4b45c44 in=2 out=1
+FLOW_INSTALL dpid=00003e0bc652a744 in=3 out=1
+PACKET_FORWARD path=A direction=reverse dpid=00003e0bc652a744 in=3 out=1
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=13.537Mbps util=27.1% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=13.521Mbps util=27.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=13.523Mbps util=27.0% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=13.523Mbps util=13.5% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=13.533Mbps util=13.5% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=13.533Mbps util=13.5% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=21.119Mbps util=21.1% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=21.143Mbps util=21.1% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201 rate=0.000Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=21.138Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=21.048Mbps util=42.1% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.827Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.941Mbps util=41.9% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.893Mbps util=20.9% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560 rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.206Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.957Mbps util=41.9% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=21.165Mbps util=42.3% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=21.037Mbps util=42.1% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=21.085Mbps util=21.1% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560 rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.203Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.880Mbps util=20.9% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.856Mbps util=20.9% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201 rate=0.000Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.853Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.837Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.831Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.841Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.841Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201 rate=0.000Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.837Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.830Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.830Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560 rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.245Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.783Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.780Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.795Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.795Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560 rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.194Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.786Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.786Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201 rate=0.000Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=21.147Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=21.205Mbps util=42.4% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=21.205Mbps util=21.2% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=21.209Mbps util=42.4% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=21.203Mbps util=42.4% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=21.203Mbps util=21.2% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=21.203Mbps util=21.2% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201 rate=0.000Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.834Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560 rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.169Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.824Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.824Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560 rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.187Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.823Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.817Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.836Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.836Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201 rate=0.000Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=21.198Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.845Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.841Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.833Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.833Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201 rate=0.000Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.828Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.815Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.815Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560 rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.207Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=15.247Mbps util=30.5% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=15.247Mbps util=15.2% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.003Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560 rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.147Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=15.360Mbps util=15.4% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=15.360Mbps util=15.4% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201 rate=0.000Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=17.909Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=15.347Mbps util=30.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=15.225Mbps util=30.5% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=0.012Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=0.012Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201 rate=0.000Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=0.012Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=0.000Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560 rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.000Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=0.012Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=0.000Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=0.000Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560 rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.000Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=0.008Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=0.008Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201 rate=0.000Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=0.000Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=0.008Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=0.000Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=0.004Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=0.000Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=0.000Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560 rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.000Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=0.004Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=0.004Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201 rate=0.000Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=0.004Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=0.004Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=0.000Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=0.000Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560 rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.000Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=0.004Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=0.004Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201 rate=0.000Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=0.000Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=0.000Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560 rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.000Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=0.008Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=0.008Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201 rate=0.000Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=0.004Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=0.008Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=0.000Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=0.000Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560 rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.000Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=0.004Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=0.000Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=0.004Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=0.004Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201 rate=0.000Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=0.000Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=0.004Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=0.003Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=0.004Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=0.004Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201 rate=0.000Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=0.000Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=0.003Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=0.003Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.002Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560 rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.000Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=0.005Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=0.005Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560 rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.000Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=0.004Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=0.004Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201 rate=0.000Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=0.000Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=0.004Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=0.005Mbps util=0.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=4.855Mbps util=9.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=4.033Mbps util=8.1% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=4.879Mbps util=4.9% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=4.879Mbps util=4.9% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201 rate=0.000Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=0.004Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=4.027Mbps util=8.1% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=4.027Mbps util=4.0% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560 rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.000Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=51.598Mbps util=100.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=49.189Mbps util=98.4% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=49.202Mbps util=98.4% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=49.202Mbps util=49.2% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560 rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.766Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=51.579Mbps util=51.6% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=51.615Mbps util=51.6% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201 rate=0.000Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=51.348Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=48.626Mbps util=97.3% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=48.626Mbps util=48.6% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560 rate=0.000Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.748Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=50.807Mbps util=100.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=48.594Mbps util=97.2% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=50.842Mbps util=50.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=50.822Mbps util=50.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201 rate=0.000Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=50.958Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+FLOW_EXPIRED direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201
+FLOW_EXPIRED direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=49.451Mbps util=98.9% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=49.451Mbps util=49.5% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.770Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=51.976Mbps util=100.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=49.417Mbps util=98.8% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=51.976Mbps util=52.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=51.988Mbps util=52.0% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=51.834Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=51.651Mbps util=100.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=49.321Mbps util=98.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=51.649Mbps util=51.6% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=51.621Mbps util=51.6% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=49.278Mbps util=98.6% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=49.278Mbps util=49.3% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.763Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=51.578Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=51.572Mbps util=100.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=49.232Mbps util=98.5% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=49.220Mbps util=98.4% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=49.220Mbps util=49.2% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.759Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=51.543Mbps util=51.5% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=51.543Mbps util=51.5% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=51.598Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=50.867Mbps util=100.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=48.850Mbps util=97.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=48.845Mbps util=97.7% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=48.845Mbps util=48.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.727Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=50.844Mbps util=50.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=50.864Mbps util=50.9% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=51.112Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=43.714Mbps util=43.7% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=43.693Mbps util=43.7% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=41.945Mbps util=83.9% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=41.945Mbps util=41.9% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.661Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=43.637Mbps util=87.3% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=41.908Mbps util=83.8% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=46.343Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.845Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.846Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.828Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.828Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.190Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.819Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.819Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=21.194Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.829Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.829Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.188Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.828Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.828Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.825Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.813Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.807Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=21.220Mbps util=42.4% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=21.216Mbps util=42.4% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=21.210Mbps util=21.2% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=21.210Mbps util=21.2% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.840Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=21.188Mbps util=42.4% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=21.188Mbps util=21.2% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.171Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.829Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.825Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.829Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.829Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.179Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.822Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.822Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=21.184Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.818Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.812Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.816Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.816Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.185Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.816Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.816Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.811Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.827Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.827Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.195Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.820Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.816Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.830Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.830Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=21.193Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=21.198Mbps util=42.4% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=21.198Mbps util=21.2% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.178Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=21.204Mbps util=21.2% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=21.204Mbps util=21.2% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=21.199Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=21.195Mbps util=42.4% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=21.190Mbps util=42.4% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.845Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.842Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.820Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.820Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.193Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.827Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.827Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.824Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.830Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.826Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.828Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.828Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.175Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.833Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.833Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=21.194Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.968Mbps util=21.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=21.105Mbps util=21.1% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.954Mbps util=41.9% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.886Mbps util=41.8% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.818Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.885Mbps util=41.8% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.885Mbps util=20.9% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.184Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=21.128Mbps util=42.3% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=21.128Mbps util=21.1% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=21.069Mbps util=42.1% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=21.115Mbps util=42.2% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=21.057Mbps util=21.1% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.920Mbps util=20.9% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.834Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.177Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.840Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.824Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.839Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.839Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=21.201Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.809Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.809Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.183Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.836Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.836Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.195Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.841Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.841Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.838Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.829Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.813Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=21.062Mbps util=42.1% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.898Mbps util=41.8% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=21.083Mbps util=21.1% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=21.083Mbps util=21.1% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.833Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.834Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.814Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.179Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.962Mbps util=21.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.962Mbps util=21.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.983Mbps util=42.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=21.128Mbps util=42.3% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=21.184Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=21.162Mbps util=42.3% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=21.182Mbps util=21.2% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.182Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.833Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.831Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.820Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.820Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.836Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.838Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.838Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.187Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.832Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.826Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.832Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.832Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.828Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.826Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.826Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.195Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=21.169Mbps util=42.3% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=21.149Mbps util=42.3% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=21.172Mbps util=21.2% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=21.172Mbps util=21.2% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.849Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=21.145Mbps util=42.3% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=21.089Mbps util=21.1% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.191Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.910Mbps util=20.9% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.910Mbps util=20.9% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.899Mbps util=41.8% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.871Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.887Mbps util=41.8% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.943Mbps util=20.9% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.186Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=21.215Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.818Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.818Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.193Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.816Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.814Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.810Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.810Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.815Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.823Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.823Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.177Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.824Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.824Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.821Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.817Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.815Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=21.216Mbps util=42.4% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=21.208Mbps util=42.4% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=21.189Mbps util=42.4% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=21.189Mbps util=21.2% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.195Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=21.198Mbps util=21.2% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=21.198Mbps util=21.2% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=21.194Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.834Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.826Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.823Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.823Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.198Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.836Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.836Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.832Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.834Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.828Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.832Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.832Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.196Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.834Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.834Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.827Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.842Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.842Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=21.183Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.824Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.820Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.822Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.822Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.190Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=21.098Mbps util=42.2% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=21.098Mbps util=21.1% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=21.416Mbps util=42.8% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=21.075Mbps util=42.2% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=21.411Mbps util=21.4% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=21.411Mbps util=21.4% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=21.171Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.209Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.927Mbps util=41.9% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.927Mbps util=20.9% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.940Mbps util=20.9% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.940Mbps util=20.9% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.174Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.808Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.915Mbps util=41.8% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.915Mbps util=41.8% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.830Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.830Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.178Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.865Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.858Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.840Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.840Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.858Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.841Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.841Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=21.202Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.824Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.824Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.182Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.829Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.824Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=21.262Mbps util=42.5% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=21.211Mbps util=42.4% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=21.201Mbps util=42.4% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=21.201Mbps util=21.2% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.175Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=21.236Mbps util=21.2% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=21.236Mbps util=21.2% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.868Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.830Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.830Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.824Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.820Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.184Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.826Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.826Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=21.188Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.784Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.776Mbps util=41.6% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.771Mbps util=41.5% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.771Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.180Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.786Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.786Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.782Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=21.088Mbps util=42.2% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.985Mbps util=42.0% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=21.068Mbps util=42.1% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.951Mbps util=21.0% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.188Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=21.071Mbps util=21.1% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=21.071Mbps util=21.1% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.821Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.953Mbps util=41.9% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=21.070Mbps util=21.1% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.200Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=21.121Mbps util=42.2% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=21.030Mbps util=42.1% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=21.141Mbps util=21.1% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=21.141Mbps util=21.1% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=21.317Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=1 rate=20.828Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00003e0bc652a744 port=3 rate=20.828Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=reverse src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38562 rate=0.179Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=1 rate=20.834Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=2 rate=20.829Mbps util=41.7% capacity=50.0Mbps
+PORT_METRIC dpid=00006a78e4b45c44 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=1 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=0000eea535180b45 port=3 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=1 rate=20.831Mbps util=20.8% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=2 rate=0.000Mbps util=0.0% capacity=100.0Mbps
+PORT_METRIC dpid=00005e8ad40ab841 port=3 rate=20.831Mbps util=20.8% capacity=100.0Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None rate=0.004Mbps
+FLOW_METRIC direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38562 dport=5201 rate=20.895Mbps
+BASELINE_STATIC_SELECT direction=forward path=A
+FLOW_PATH_PIN direction=forward path=A src=10.0.0.1 dst=10.0.0.2 proto=6 sport=38560 dport=5201
+FLOW_INSTALL dpid=00003e0bc652a744 in=1 out=3
+FLOW_INSTALL dpid=00006a78e4b45c44 in=1 out=2
+FLOW_INSTALL dpid=00005e8ad40ab841 in=3 out=1
+PACKET_FORWARD path=A direction=forward dpid=00005e8ad40ab841 in=3 out=1
+BASELINE_STATIC_SELECT direction=reverse path=A
+FLOW_PATH_PIN direction=reverse path=A src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=38560
+FLOW_INSTALL dpid=00005e8ad40ab841 in=1 out=3
+FLOW_INSTALL dpid=00006a78e4b45c44 in=2 out=1
+FLOW_INSTALL dpid=00003e0bc652a744 in=3 out=1
+PACKET_FORWARD path=A direction=reverse dpid=00003e0bc652a744 in=3 out=1
+FLOW_INSTALL dpid=00005e8ad40ab841 in=1 out=3
+FLOW_INSTALL dpid=00006a78e4b45c44 in=2 out=1
+FLOW_INSTALL dpid=00003e0bc652a744 in=3 out=1
+PACKET_FORWARD path=A direction=reverse dpid=00003e0bc652a744 in=3 out=1
+FLOW_INSTALL dpid=00005e8ad40ab841 in=1 out=3
+FLOW_INSTALL dpid=00006a78e4b45c44 in=2 out=1
+FLOW_INSTALL dpid=00003e0bc652a744 in=3 out=1
+PACKET_FORWARD path=A direction=reverse dpid=00003e0bc652a744 in=3 out=1
+FLOW_INSTALL dpid=00005e8ad40ab841 in=1 out=3
+FLOW_INSTALL dpid=00006a78e4b45c44 in=2 out=1
+FLOW_INSTALL dpid=00003e0bc652a744 in=3 out=1
+PACKET_FORWARD path=A direction=reverse dpid=00003e0bc652a744 in=3 out=1
+FLOW_INSTALL dpid=00005e8ad40ab841 in=1 out=3
+FLOW_INSTALL dpid=00006a78e4b45c44 in=2 out=1
+FLOW_INSTALL dpid=00003e0bc652a744 in=3 out=1
+PACKET_FORWARD path=A direction=reverse dpid=00003e0bc652a744 in=3 out=1

@@ -1,0 +1,8504 @@
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:15:39
+Path     : PATH A - S1 > S2 > S4
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: NO
+
+[S1]
+sport=55376 packets=13 bytes=1381 output=1
+sport=55388 packets=104225 bytes=157001215 output=1
+[S2]
+sport=55376 packets=14 bytes=1455 output=2
+sport=55388 packets=104221 bytes=156993719 output=2
+[S3]
+No matching forward flow
+[S4]
+sport=55376 packets=14 bytes=1455 output=3
+sport=55388 packets=104195 bytes=156954355 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:15:41
+Path     : PATH A - S1 > S2 > S4
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: NO
+
+[S1]
+sport=55376 packets=13 bytes=1381 output=1
+sport=55388 packets=104225 bytes=157001215 output=1
+[S2]
+sport=55376 packets=14 bytes=1455 output=2
+sport=55388 packets=104221 bytes=156993719 output=2
+[S3]
+No matching forward flow
+[S4]
+sport=55376 packets=14 bytes=1455 output=3
+sport=55388 packets=104195 bytes=156954355 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:15:43
+Path     : PATH A - S1 > S2 > S4
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: NO
+
+[S1]
+sport=55376 packets=13 bytes=1381 output=1
+sport=55388 packets=104225 bytes=157001215 output=1
+[S2]
+sport=55376 packets=14 bytes=1455 output=2
+sport=55388 packets=104221 bytes=156993719 output=2
+[S3]
+No matching forward flow
+[S4]
+sport=55376 packets=14 bytes=1455 output=3
+sport=55388 packets=104195 bytes=156954355 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:15:46
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:15:48
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:15:50
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:15:52
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:15:54
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:15:57
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:15:59
+Path     : PATH A - S1 > S2 > S4
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: NO
+
+[S1]
+sport=51260 packets=6 bytes=582 output=1
+sport=51266 packets=2641 bytes=3975431 output=1
+[S2]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=3462 bytes=5210721 output=2
+[S3]
+No matching forward flow
+[S4]
+sport=51260 packets=7 bytes=656 output=3
+sport=51266 packets=3519 bytes=5297019 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:01
+Path     : PATH A - S1 > S2 > S4
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: NO
+
+[S1]
+sport=51260 packets=6 bytes=582 output=1
+sport=51266 packets=7009 bytes=10555175 output=1
+[S2]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=7010 bytes=10555249 output=2
+[S3]
+No matching forward flow
+[S4]
+sport=51260 packets=7 bytes=656 output=3
+sport=51266 packets=7010 bytes=10555249 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:03
+Path     : PATH A - S1 > S2 > S4
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: NO
+
+[S1]
+sport=51260 packets=6 bytes=582 output=1
+sport=51266 packets=10467 bytes=15764139 output=1
+[S2]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=10468 bytes=15764213 output=2
+[S3]
+No matching forward flow
+[S4]
+sport=51260 packets=7 bytes=656 output=3
+sport=51266 packets=11378 bytes=17134993 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:06
+Path     : PATH A - S1 > S2 > S4
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: NO
+
+[S1]
+sport=51260 packets=6 bytes=582 output=1
+sport=51266 packets=14835 bytes=22343883 output=1
+[S2]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=14836 bytes=22343957 output=2
+[S3]
+No matching forward flow
+[S4]
+sport=51260 packets=7 bytes=656 output=3
+sport=51266 packets=14836 bytes=22343957 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:08
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=18384 bytes=27689925 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=910 bytes=1370780 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=910 bytes=1370780 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:10
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=22752 bytes=34269669 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=5278 bytes=7950524 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=5278 bytes=7950524 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:12
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=26210 bytes=39478633 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=8827 bytes=13296566 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=8736 bytes=13159488 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:14
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=29668 bytes=44687597 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=13104 bytes=19739232 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=13104 bytes=19739232 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:17
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=34036 bytes=51267341 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=16613 bytes=25025410 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=16562 bytes=24948196 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:19
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=37494 bytes=56476305 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=20930 bytes=31527940 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=20930 bytes=31527940 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:21
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=41862 bytes=63056049 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=24479 bytes=36873982 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=24479 bytes=36873982 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:23
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=45411 bytes=68402091 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=28756 bytes=43316648 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=28756 bytes=43316648 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:26
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=49870 bytes=75118913 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=32396 bytes=48799768 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=32369 bytes=48759586 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:28
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=53328 bytes=80327877 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=35854 bytes=54008732 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=36673 bytes=55242434 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:30
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=57696 bytes=86907621 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=40195 bytes=60548294 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=40131 bytes=60451398 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:32
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=61154 bytes=92116585 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=43680 bytes=65797440 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=43680 bytes=65797440 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:35
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=65522 bytes=98696329 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=48048 bytes=72377184 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=47957 bytes=72240106 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:37
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=68980 bytes=103905293 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=51506 bytes=77586148 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=51506 bytes=77586148 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:39
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=73348 bytes=110485037 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=55874 bytes=84165892 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=55965 bytes=84302970 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:41
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=76806 bytes=115694001 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=59332 bytes=89374856 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=59423 bytes=89511934 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:44
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=81174 bytes=122273745 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=63700 bytes=95954600 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=63791 bytes=96091678 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:46
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=84632 bytes=127482709 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=67158 bytes=101163564 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=67249 bytes=101300642 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:48
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=89000 bytes=134062453 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=71526 bytes=107743308 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=71617 bytes=107880386 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:50
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=92458 bytes=139271417 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=74984 bytes=112952272 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=75075 bytes=113089350 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:53
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=96007 bytes=144617459 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=79352 bytes=119532016 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=79443 bytes=119669094 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:55
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=6 bytes=582 output=2
+sport=51266 packets=100375 bytes=151197203 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=0 bytes=0 output=2
+sport=51266 packets=82901 bytes=124878058 output=2
+[S4]
+sport=51260 packets=0 bytes=0 output=3
+sport=51266 packets=82904 bytes=124882600 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:57
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=7 bytes=649 output=2
+sport=51266 packets=103833 bytes=156406167 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=1 bytes=67 output=2
+sport=51266 packets=86359 bytes=130087022 output=2
+[S4]
+sport=51260 packets=1 bytes=67 output=3
+sport=51266 packets=86450 bytes=130224100 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:16:59
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:01
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:04
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:06
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:08
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:10
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:13
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:15
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:17
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:19
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:21
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:24
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:26
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:28
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:30
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:33
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:35
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:37
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:39
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+sport=48860 packets=6 bytes=590 output=3
+sport=48872 packets=1 bytes=74 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:42
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=3492 bytes=5257581 output=1
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+sport=48872 packets=3461 bytes=5209207 output=2
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=3461 bytes=5209207 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:44
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=7009 bytes=10555175 output=1
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+sport=48872 packets=7010 bytes=10555249 output=2
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=7010 bytes=10555249 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:46
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=10688 bytes=16107085 output=1
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+sport=48872 packets=10677 bytes=16088991 output=2
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=10600 bytes=15973109 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:49
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=13028 bytes=19649845 output=1
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+sport=48872 packets=13597 bytes=20509871 output=2
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=13517 bytes=20389447 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:51
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=15938 bytes=24055585 output=1
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+sport=48872 packets=16503 bytes=24909555 output=2
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=16420 bytes=24784589 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:53
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=18872 bytes=28497661 output=1
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+sport=48872 packets=18866 bytes=28487137 output=2
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=19348 bytes=29217581 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:56
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=21774 bytes=32891289 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+sport=48872 packets=1659 bytes=2511726 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=1899 bytes=2875086 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:17:58
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=32193 bytes=48649543 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=10328 bytes=15621176 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=10419 bytes=15758254 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:01
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=36561 bytes=55229287 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=14696 bytes=22200920 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=14787 bytes=22337998 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:03
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=40019 bytes=60438251 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=19064 bytes=28780664 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=19064 bytes=28780664 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:05
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=44387 bytes=67017995 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=22522 bytes=33989628 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=22613 bytes=34126706 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:08
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=47845 bytes=72226959 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=26890 bytes=40569372 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=26890 bytes=40569372 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:10
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=52213 bytes=78806703 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=30348 bytes=45778336 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=30412 bytes=45875232 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:12
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=56490 bytes=85249369 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=34716 bytes=52358080 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=34716 bytes=52358080 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:14
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=60039 bytes=90595411 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=38174 bytes=57567044 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=39084 bytes=58937824 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:17
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=64316 bytes=97038077 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=42542 bytes=64146788 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=42542 bytes=64146788 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:19
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=67865 bytes=102384119 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=46839 bytes=70619734 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=46910 bytes=70726532 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:21
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=72142 bytes=108826785 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=50368 bytes=75935496 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=50368 bytes=75935496 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:24
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=76529 bytes=115434599 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=54664 bytes=82406232 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=54755 bytes=82543310 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:26
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=79987 bytes=120643563 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=59032 bytes=88985976 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=59123 bytes=89123054 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:28
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=84355 bytes=127223307 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=62490 bytes=94194940 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=62581 bytes=94332018 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:31
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=88723 bytes=133803051 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=66858 bytes=100774684 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=66949 bytes=100911762 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:33
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=92181 bytes=139012015 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=71226 bytes=107354428 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=71226 bytes=107354428 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:35
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=96549 bytes=145591759 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=74684 bytes=112563392 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=74775 bytes=112700470 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:38
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=100007 bytes=150800723 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=79052 bytes=119143136 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=79052 bytes=119143136 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:40
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:42
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:44
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:47
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:49
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:51
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:53
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:55
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:18:58
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:00
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:02
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:04
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:06
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:09
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:11
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:13
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:15
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:18
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:20
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:22
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:24
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:26
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:29
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:31
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:33
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:35
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:37
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:40
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: NO
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:42
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:44
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:46
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:48
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:51
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:53
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:55
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:19:57
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:00
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:02
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:04
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:06
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:08
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:11
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:13
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:15
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:17
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:19
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:22
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:24
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:26
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:28
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:31
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:33
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:35
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:37
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:40
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:42
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:44
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:46
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:49
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:51
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:53
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:55
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:20:58
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:00
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:02
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:04
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:06
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:09
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:11
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:13
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:15
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:18
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:20
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:22
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:24
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:26
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:29
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:31
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:33
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:35
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:38
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:40
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:42
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:44
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:46
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:49
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:51
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:53
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:55
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:21:58
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:00
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:02
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:04
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:06
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:09
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:11
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:13
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:15
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:18
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:20
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:22
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:24
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:27
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:29
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:31
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:33
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:36
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:38
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:40
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:43
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:45
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:47
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:49
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:52
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:54
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:56
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:22:58
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:01
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:03
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:05
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:07
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:10
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:12
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:14
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:16
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:19
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:21
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:23
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:25
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:28
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:30
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:32
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:35
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:37
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:39
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:42
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:44
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:46
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:49
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:51
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:53
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:55
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:23:58
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:00
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:02
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:04
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:07
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:09
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:11
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:13
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:16
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:18
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:20
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:22
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:25
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:27
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:29
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:31
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:34
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:36
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:38
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:40
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:43
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:45
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:47
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:49
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:52
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:54
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:56
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:24:59
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:01
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:03
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:05
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:07
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:10
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:12
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:14
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:17
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:19
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:21
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:23
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:25
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:28
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:30
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:32
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:34
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:37
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:39
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:42
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:44
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:46
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:48
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:51
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:53
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:55
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:25:58
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:00
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:02
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:05
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:07
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:09
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:11
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:14
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:16
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:18
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:20
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:23
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:25
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:27
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:29
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:32
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:34
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:36
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:38
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:40
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:43
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:45
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:47
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:49
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:52
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:54
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:56
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:26:58
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:01
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:03
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:05
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:07
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:09
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:12
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:14
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:16
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:18
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:21
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:23
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:25
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:27
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:29
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:32
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:34
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:36
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:38
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:40
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:43
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:45
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:47
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:49
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:52
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:54
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:56
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:27:58
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:00
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:03
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:05
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:07
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:09
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:12
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:14
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:16
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:18
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:21
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:23
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:25
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:27
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:30
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:32
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:34
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:36
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:39
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:41
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:43
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:45
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:48
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:50
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:52
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:55
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:57
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:28:59
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:01
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:04
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:06
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:08
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:10
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:13
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:15
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:17
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:19
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:22
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:24
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:26
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:28
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:31
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:33
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:35
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:37
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:40
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:42
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:44
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:46
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:49
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:51
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:53
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:55
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:29:58
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:00
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:03
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:05
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:07
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:09
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:12
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:14
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:16
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:18
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:20
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:23
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:25
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:27
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:29
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:32
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:34
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:36
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:38
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:41
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:43
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:45
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:47
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:49
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:52
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:54
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:56
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:30:58
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:01
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:03
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:05
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:07
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:09
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:12
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:14
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:16
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:18
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:21
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:23
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:25
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:27
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:30
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:32
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:34
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:36
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:39
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:41
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:43
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:45
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:48
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:50
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:52
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:54
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:56
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:31:59
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:32:01
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:32:03
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:32:05
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:32:08
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:32:10
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:32:12
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:32:14
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:32:17
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:32:19
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:32:21
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:32:23
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:32:25
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:32:27
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:32:29
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:32:32
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:32:34
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:32:36
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:32:38
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : LINK_FAILURE
+Waktu    : 2026-12-08 16:32:40
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+

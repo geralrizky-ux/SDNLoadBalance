@@ -1,0 +1,47 @@
+DISRUPTION SCENARIO - COMPLETE DERIVED STATISTICS
+Source: original per-run TCP/Ping logs and jitter per-run CSV
+N = 5 per method
+SD = sample standard deviation (n-1)
+ICMP loss calculated from (transmitted - received) / transmitted
+
+TCP throughput (Mbps)
+  Baseline: mean=20.000000, SD=0.000000
+  Adaptive: mean=20.000000, SD=0.000000
+
+TCP retransmissions (count)
+  Baseline: mean=4726.800000, SD=539.039609
+  Adaptive: mean=37.200000, SD=50.484651
+
+ICMP packet loss (%)
+  Baseline: mean=11.091136, SD=0.102222
+  Adaptive: mean=0.000000, SD=0.000000
+
+Average RTT (ms)
+  Baseline: mean=2.121200, SD=0.281777
+  Adaptive: mean=2.459400, SD=0.089690
+
+Full-period successive RTT variation (ms)
+  Baseline: mean=0.556853, SD=0.086366
+  Adaptive: mean=0.635725, SD=0.066464
+
+Link-down duration (sec)
+  Baseline: mean=20.491236, SD=0.211727
+  Adaptive: mean=20.363504, SD=0.014813
+
+ADAPTIVE CHANGE RELATIVE TO BASELINE
+TCP retransmission reduction: 99.2130%
+ICMP loss relative reduction: 100.0000%
+ICMP loss absolute reduction: 11.091136 percentage points
+Average RTT increase: 15.9438%
+
+DURING LINK OUTAGE
+Baseline: N/A; no valid consecutive RTT pairs across all five runs.
+Adaptive: mean=0.868006 ms, SD=0.160825 ms
+
+METHODOLOGY NOTES
+- RTT is round-trip time.
+- Ping mdev is retained separately from SD across run-level RTT means.
+- Successive RTT variation is not automatically RFC-standardized jitter.
+- Baseline outage variation is N/A, not zero.
+- Controller cleanup duration is not end-to-end network convergence.
+- Original experiment logs remain unchanged.

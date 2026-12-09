@@ -1,0 +1,41 @@
+WIRESHARK TCP THROUGHPUT GRAPH METADATA
+
+Date: 2026-12-05
+Category: Additional TCP validation
+Not part of the 30 main experimental repetitions.
+
+Graph:
+wireshark_tcp_throughput_h1_h2_validation_20261205.pdf
+
+Source capture:
+capture_h1_h2_tcp_validation_20261205.pcap
+
+Tool:
+Wireshark - TCP Stream Graphs - Throughput
+
+Flow direction:
+H1 10.0.0.1:56928 -> H2 10.0.0.2:5201
+
+Packet count:
+H1 -> H2: 165250
+H2 -> H1: 49946
+Total: 215196
+
+Capture first-to-last duration:
+20.036547 seconds
+
+Associated iPerf3 result:
+Sender: 96.0 Mbps, 229 MB
+Receiver: 95.5 Mbps, 228 MB
+Retransmissions: 63
+
+Graph PDF SHA256:
+7c3f4a5fb58dfd2343b4a267aca788349077cbfd56c642f6b80ea06f4e1c724b
+
+Source PCAP SHA256:
+19825a5c53334afa0261de99f235ddbb84d285feaf2ef6bd320e8345253db5db
+
+Interpretation:
+The graph visualizes the TCP throughput of the additional H1-to-H2
+iPerf3 validation test. It is supporting evidence and must not be
+mixed with the primary 30-run experimental dataset.

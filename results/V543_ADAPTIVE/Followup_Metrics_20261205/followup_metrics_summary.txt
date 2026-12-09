@@ -1,0 +1,43 @@
+FOLLOW-UP METRICS - V5.4.3 ADAPTIVE
+Tanggal: 5 Desember 2026
+
+1. DELAY / RTT - NORMAL
+Source: H1 (10.0.0.1)
+Destination: H2 (10.0.0.2)
+ICMP packets: 100
+Packets received: 100
+Packet loss: 0%
+RTT minimum: 2.294 ms
+RTT average: 2.988 ms
+RTT maximum: 14.308 ms
+
+2. CONTROLLER RESOURCES - IDLE
+Sampling duration: 60 seconds
+Samples: 61
+CPU average: 0.08%
+CPU minimum: 0.00%
+CPU maximum: 1.00%
+Memory average: 0.60%
+VIRT average: 74.24 MiB
+RES average: 59.92 MiB
+
+3. CONTROLLER RESOURCES - ACTIVE
+Traffic: TCP H1 -> H2
+Target bitrate: 20 Mbps
+Duration: 60 seconds
+Samples: 61
+Transfer: 143 MB
+Sender throughput: 20.0 Mbps
+Receiver throughput: 20.0 Mbps
+TCP retransmissions: 0
+CPU average: 0.15%
+CPU minimum: 0.00%
+CPU maximum: 2.00%
+Memory average: 0.60%
+VIRT average: 74.24 MiB
+RES average: 59.93 MiB
+
+Note:
+Results are observations from individual tests.
+They are not five-run averages.
+RTT is round-trip time, not one-way delay.

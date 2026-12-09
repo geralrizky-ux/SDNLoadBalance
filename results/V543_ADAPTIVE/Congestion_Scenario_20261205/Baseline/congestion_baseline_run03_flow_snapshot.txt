@@ -1,0 +1,29 @@
+Sat Dec  5 09:03:17 AM UTC 2026
+
+========== S1 ==========
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=20.026s, table=0, n_packets=6, n_bytes=583, idle_timeout=60, send_flow_rem priority=100,tcp,in_port=3,dl_src=02:42:32:26:0a:00,dl_dst=02:42:87:a9:be:00,nw_src=10.0.0.1,nw_dst=10.0.0.2,tp_src=59282,tp_dst=5201 actions=output:1
+ cookie=0x0, duration=20.021s, table=0, n_packets=7, n_bytes=474, idle_timeout=60, send_flow_rem priority=100,tcp,in_port=1,dl_src=02:42:87:a9:be:00,dl_dst=02:42:32:26:0a:00,nw_src=10.0.0.2,nw_dst=10.0.0.1,tp_src=5201,tp_dst=59282 actions=output:3
+ cookie=0x0, duration=20.011s, table=0, n_packets=33957, n_bytes=51146287, idle_timeout=60, send_flow_rem priority=100,tcp,in_port=3,dl_src=02:42:32:26:0a:00,dl_dst=02:42:87:a9:be:00,nw_src=10.0.0.1,nw_dst=10.0.0.2,tp_src=59288,tp_dst=5201 actions=output:1
+ cookie=0x0, duration=20.003s, table=0, n_packets=7903, n_bytes=522014, idle_timeout=60, send_flow_rem priority=100,tcp,in_port=1,dl_src=02:42:87:a9:be:00,dl_dst=02:42:32:26:0a:00,nw_src=10.0.0.2,nw_dst=10.0.0.1,tp_src=5201,tp_dst=59288 actions=output:3
+ cookie=0x0, duration=24131.728s, table=0, n_packets=136, n_bytes=8530, priority=0 actions=CONTROLLER:65535
+
+========== S2 ==========
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=20.095s, table=0, n_packets=6, n_bytes=583, idle_timeout=60, send_flow_rem priority=100,tcp,in_port=1,dl_src=02:42:32:26:0a:00,dl_dst=02:42:87:a9:be:00,nw_src=10.0.0.1,nw_dst=10.0.0.2,tp_src=59282,tp_dst=5201 actions=meter:1,output:2
+ cookie=0x0, duration=20.090s, table=0, n_packets=7, n_bytes=474, idle_timeout=60, send_flow_rem priority=100,tcp,in_port=2,dl_src=02:42:87:a9:be:00,dl_dst=02:42:32:26:0a:00,nw_src=10.0.0.2,nw_dst=10.0.0.1,tp_src=5201,tp_dst=59282 actions=meter:1,output:1
+ cookie=0x0, duration=20.080s, table=0, n_packets=34872, n_bytes=52523197, idle_timeout=60, send_flow_rem priority=100,tcp,in_port=1,dl_src=02:42:32:26:0a:00,dl_dst=02:42:87:a9:be:00,nw_src=10.0.0.1,nw_dst=10.0.0.2,tp_src=59288,tp_dst=5201 actions=meter:1,output:2
+ cookie=0x0, duration=20.071s, table=0, n_packets=8099, n_bytes=534998, idle_timeout=60, send_flow_rem priority=100,tcp,in_port=2,dl_src=02:42:87:a9:be:00,dl_dst=02:42:32:26:0a:00,nw_src=10.0.0.2,nw_dst=10.0.0.1,tp_src=5201,tp_dst=59288 actions=meter:1,output:1
+ cookie=0x0, duration=24131.588s, table=0, n_packets=770863, n_bytes=1148217437, priority=0 actions=CONTROLLER:65535
+
+========== S3 ==========
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=24131.685s, table=0, n_packets=90, n_bytes=6244, priority=0 actions=CONTROLLER:65535
+
+========== S4 ==========
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=20.241s, table=0, n_packets=7, n_bytes=657, idle_timeout=60, send_flow_rem priority=100,tcp,in_port=1,dl_src=02:42:32:26:0a:00,dl_dst=02:42:87:a9:be:00,nw_src=10.0.0.1,nw_dst=10.0.0.2,tp_src=59282,tp_dst=5201 actions=output:3
+ cookie=0x0, duration=20.236s, table=0, n_packets=6, n_bytes=400, idle_timeout=60, send_flow_rem priority=100,tcp,in_port=3,dl_src=02:42:87:a9:be:00,dl_dst=02:42:32:26:0a:00,nw_src=10.0.0.2,nw_dst=10.0.0.1,tp_src=5201,tp_dst=59282 actions=output:1
+ cookie=0x0, duration=20.226s, table=0, n_packets=34857, n_bytes=52501183, idle_timeout=60, send_flow_rem priority=100,tcp,in_port=1,dl_src=02:42:32:26:0a:00,dl_dst=02:42:87:a9:be:00,nw_src=10.0.0.1,nw_dst=10.0.0.2,tp_src=59288,tp_dst=5201 actions=output:3
+ cookie=0x0, duration=20.217s, table=0, n_packets=8098, n_bytes=534924, idle_timeout=60, send_flow_rem priority=100,tcp,in_port=3,dl_src=02:42:87:a9:be:00,dl_dst=02:42:32:26:0a:00,nw_src=10.0.0.2,nw_dst=10.0.0.1,tp_src=5201,tp_dst=59288 actions=output:1
+ cookie=0x0, duration=24131.226s, table=0, n_packets=612079, n_bytes=911623839, priority=0 actions=CONTROLLER:65535

@@ -1,0 +1,15 @@
+PING 10.0.0.2 (10.0.0.2): 56 data bytes
+64 bytes from 10.0.0.2: seq=0 ttl=64 time=10.056 ms
+64 bytes from 10.0.0.2: seq=1 ttl=64 time=2.590 ms
+64 bytes from 10.0.0.2: seq=2 ttl=64 time=3.171 ms
+64 bytes from 10.0.0.2: seq=3 ttl=64 time=2.744 ms
+64 bytes from 10.0.0.2: seq=4 ttl=64 time=2.470 ms
+64 bytes from 10.0.0.2: seq=5 ttl=64 time=2.401 ms
+64 bytes from 10.0.0.2: seq=6 ttl=64 time=2.786 ms
+64 bytes from 10.0.0.2: seq=7 ttl=64 time=3.193 ms
+64 bytes from 10.0.0.2: seq=8 ttl=64 time=2.476 ms
+64 bytes from 10.0.0.2: seq=9 ttl=64 time=2.430 ms
+
+--- 10.0.0.2 ping statistics ---
+10 packets transmitted, 10 packets received, 0% packet loss
+round-trip min/avg/max = 2.401/3.431/10.056 ms

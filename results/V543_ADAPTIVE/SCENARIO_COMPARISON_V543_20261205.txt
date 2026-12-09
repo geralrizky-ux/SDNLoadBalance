@@ -1,0 +1,44 @@
+SCENARIO COMPARISON - SDN ADAPTIVE LOAD BALANCING V5.4.3
+Date: 2026-12-05
+Each scenario uses 5 Baseline and 5 Adaptive repetitions.
+Mean and SD are shown where available in audited summaries.
+
+NORMAL
+TCP throughput: Baseline 20.00 Mbps; Adaptive 20.00 Mbps.
+TCP retransmissions: 193.20 ± 136.14 vs 12.40 ± 18.98.
+Retransmission reduction: 93.5818%.
+
+CONGESTION
+TCP throughput: 20.00 Mbps for both methods.
+TCP retransmissions: 719.80 ± 222.52 vs 172.00 ± 96.32.
+Retransmission reduction: 76.1045%.
+UDP receiver throughput: 27.84 ± 0.2608 vs 35.00 ± 0.00 Mbps.
+UDP throughput increase: 25.7184%.
+UDP packet loss: 20.030153 ± 0.758259% vs 0.027084 ± 0.020551%.
+Relative UDP loss reduction: 99.8648%.
+UDP jitter: 0.5572 ± 0.192619 vs 0.1502 ± 0.043471 ms.
+UDP jitter reduction: 73.0438%.
+MBB confirmed in 3/5 Adaptive repetitions.
+
+DISRUPTION
+TCP retransmissions: Baseline mean 4726.8; Adaptive mean 37.2.
+Approximate retransmission reduction: 99.2130%.
+ICMP packet loss: Baseline mean 11.09112%; Adaptive 0%.
+Average RTT: Baseline 2.1212 ms; Adaptive 2.4594 ms.
+Adaptive RTT increase: 15.9438%.
+Full-period successive RTT variation: 0.556853 vs 0.635725 ms.
+Adaptive variation increase: 14.1639%.
+Outage variation: Baseline N/A; Adaptive 0.868006 ± 0.160825 ms.
+Adaptive failover evidence: 5/5 repetitions.
+
+METHODOLOGY CAUTIONS
+- Do not combine metrics across scenarios into one score.
+- ICMP loss is distinct from UDP datagram loss.
+- TCP retransmissions are not packet-loss percentage.
+- Average RTT is round-trip time, not one-way delay.
+- Successive RTT variation is not automatically RFC jitter.
+- Baseline outage jitter is N/A because no valid RTT pairs exist.
+- Controller cleanup duration is not end-to-end convergence time.
+- Follow-up PCAP validation is separate from the 30 main runs.
+
+See the CSV file for structured metric-level comparison.

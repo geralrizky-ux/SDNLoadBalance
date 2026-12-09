@@ -1,0 +1,39 @@
+Sat Dec  5 09:32:15 AM UTC 2026
+PING 10.0.0.2 (10.0.0.2): 56 data bytes
+64 bytes from 10.0.0.2: seq=0 ttl=64 time=10.981 ms
+64 bytes from 10.0.0.2: seq=1 ttl=64 time=2.302 ms
+64 bytes from 10.0.0.2: seq=2 ttl=64 time=2.032 ms
+64 bytes from 10.0.0.2: seq=3 ttl=64 time=1.953 ms
+64 bytes from 10.0.0.2: seq=4 ttl=64 time=2.442 ms
+
+--- 10.0.0.2 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 1.953/3.942/10.981 ms
+
+=== PATH READINESS ===
+PATH_COMPARE direction=forward A(ready=False util=0.0% score=0.014) B(ready=False util=0.0% score=0.014)
+PATH_COMPARE direction=reverse A(ready=False util=0.0% score=0.014) B(ready=False util=0.0% score=0.014)
+PATH_COMPARE direction=forward A(ready=True util=0.0% score=0.014) B(ready=True util=0.0% score=0.014)
+PATH_COMPARE direction=reverse A(ready=True util=0.0% score=0.014) B(ready=True util=0.0% score=0.014)
+PATH_COMPARE direction=forward A(ready=True util=0.0% score=0.014) B(ready=True util=0.0% score=0.014)
+PATH_COMPARE direction=reverse A(ready=True util=0.0% score=0.014) B(ready=True util=0.0% score=0.014)
+PATH_COMPARE direction=forward A(ready=True util=0.0% score=0.014) B(ready=True util=0.0% score=0.014)
+PATH_COMPARE direction=reverse A(ready=True util=0.0% score=0.014) B(ready=True util=0.0% score=0.014)
+
+=== SELEKSI PATH ===
+ADAPTIVE_SELECT direction=forward path=B util_est=0.0% delay_est=2.00ms score=0.014 reason=cold_start_or_no_safe_measured_path
+FLOW_PATH_PIN direction=forward path=B src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None
+ADAPTIVE_SELECT direction=reverse path=B util_est=0.0% delay_est=2.00ms score=0.014 reason=cold_start_or_no_safe_measured_path
+FLOW_PATH_PIN direction=reverse path=B src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None
+ADAPTIVE_SELECT direction=forward path=A util_est=0.0% delay_est=2.00ms score=0.014 reason=near_tie
+FLOW_PATH_PIN direction=forward path=A src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None
+ADAPTIVE_SELECT direction=reverse path=B util_est=0.0% delay_est=2.00ms score=0.014 reason=near_tie
+FLOW_PATH_PIN direction=reverse path=B src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None
+ADAPTIVE_SELECT direction=forward path=A util_est=0.0% delay_est=2.00ms score=0.014 reason=near_tie
+FLOW_PATH_PIN direction=forward path=A src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None
+ADAPTIVE_SELECT direction=reverse path=B util_est=0.0% delay_est=2.00ms score=0.014 reason=near_tie
+FLOW_PATH_PIN direction=reverse path=B src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None
+ADAPTIVE_SELECT direction=forward path=A util_est=0.0% delay_est=2.00ms score=0.014 reason=near_tie
+FLOW_PATH_PIN direction=forward path=A src=10.0.0.1 dst=10.0.0.2 proto=1 sport=None dport=None
+ADAPTIVE_SELECT direction=reverse path=B util_est=0.0% delay_est=2.00ms score=0.014 reason=near_tie
+FLOW_PATH_PIN direction=reverse path=B src=10.0.0.2 dst=10.0.0.1 proto=1 sport=None dport=None

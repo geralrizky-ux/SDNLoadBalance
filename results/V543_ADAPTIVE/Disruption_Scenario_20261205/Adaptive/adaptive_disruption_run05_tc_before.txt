@@ -1,0 +1,9 @@
+PATH A / S2 eth2
+qdisc tbf 8001: root refcnt 2 rate 50Mbit burst 128Kb lat 50ms 
+ Sent 12599220732 bytes 8406341 pkt (dropped 0, overlimits 2124373 requeues 0) 
+ backlog 0b 0p requeues 0
+
+PATH B / S3 eth2
+qdisc tbf 8002: root refcnt 2 rate 100Mbit burst 256Kb lat 50ms 
+ Sent 4728812090 bytes 3143029 pkt (dropped 0, overlimits 34213 requeues 0) 
+ backlog 0b 0p requeues 0

@@ -1,0 +1,487 @@
+MASTER REKAP PENELITIAN
+SDN ADAPTIVE LOAD BALANCING DENGAN MAKE-BEFORE-BREAK (MBB)
+Controller V5.4.3 | GNS3 | Open vSwitch | Ryu | OpenFlow 1.3
+Tanggal eksperimen: 5 Desember 2026
+Versi dokumen: REV2
+
+======================================================================
+1. TUJUAN DAN RUANG LINGKUP PENELITIAN
+======================================================================
+
+Penelitian mengevaluasi Adaptive Load Balancing pada Software-Defined
+Networking (SDN) menggunakan controller Ryu dan OpenFlow 1.3. Mekanisme
+perpindahan jalur menggunakan pendekatan Make-Before-Break (MBB).
+
+Evaluasi membandingkan:
+1. Baseline: forwarding statis melalui Path A.
+2. Adaptive: pemilihan jalur berdasarkan kondisi jaringan dan mekanisme
+   migrasi aliran menggunakan MBB.
+
+Tiga skenario pengujian:
+- Normal
+- Congestion
+- Disruption
+
+Rancangan eksperimen utama:
+- 5 pengulangan Baseline untuk setiap skenario.
+- 5 pengulangan Adaptive untuk setiap skenario.
+- Total 30 pengulangan pengukuran utama: 3 skenario x 2 metode x 5 run.
+
+Catatan integritas:
+- Pada Normal Baseline, file run04_incomplete.log merupakan percobaan
+  yang tidak selesai. File tersebut dipertahankan sebagai bukti historis.
+  Pengukuran run04 menggunakan normal_baseline_run04_rerun.log yang
+  selesai, bukan file incomplete.
+- Percobaan tambahan pada folder Followup_Metrics bukan bagian dari
+  30 pengulangan eksperimen utama.
+- Tidak dilakukan perubahan terhadap source controller utama selama
+  audit hasil ini.
+
+======================================================================
+2. TOPOLOGI DAN KONFIGURASI PENELITIAN
+======================================================================
+
+Jalur A:
+H1 -- S1 -- S2 -- S4 -- H2
+Kapasitas bottleneck acuan: 50 Mbps.
+
+Jalur B:
+H1 -- S1 -- S3 -- S4 -- H2
+Kapasitas bottleneck acuan: 100 Mbps.
+
+Alamat host:
+- H1: 10.0.0.1
+- H2: 10.0.0.2
+- H3: 10.0.0.3 (generator trafik background UDP pada pengujian
+  congestion).
+
+Source controller:
+adaptive_controller_gns3_v5_4_3 (eksperimen V5.4.3).
+
+SHA256 source controller:
+2e6067ec66ae9543a9e95351572e47d35d9d98ef02cdc471eda1ecb910ac5523
+
+Desain controller menggunakan informasi kondisi jalur dan mekanisme
+MBB. Perpindahan jalur harus dibaca bersama bukti pemilihan jalur,
+instalasi flow, barrier, dan cleanup; satu event log saja tidak cukup
+untuk menyatakan seluruh proses migrasi berhasil.
+
+======================================================================
+3. RINGKASAN HASIL EKSPERIMEN UTAMA
+======================================================================
+
+Seluruh nilai ditulis sebagai mean +/- sample standard deviation (SD),
+berdasarkan lima run per metode, kecuali jika dinyatakan lain.
+
+Interpretasi perubahan:
+- Nilai negatif berarti nilai Adaptive lebih rendah daripada Baseline.
+- Nilai positif berarti nilai Adaptive lebih tinggi daripada Baseline.
+- Arah perubahan yang menguntungkan bergantung pada karakteristik
+  metrik. Penurunan RTT, misalnya, umumnya lebih baik daripada kenaikan.
+- Persentase perubahan bukan ukuran signifikansi statistik.
+
+----------------------------------------------------------------------
+3.1 NORMAL SCENARIO
+----------------------------------------------------------------------
+
+Metrik                         Baseline             Adaptive
+TCP throughput (Mbps)          20.00 +/- 0.00        20.00 +/- 0.00
+TCP transfer (MB)               143 +/- 0             143 +/- 0
+TCP retransmissions             193.20 +/- 136.14     12.40 +/- 18.98
+
+Perubahan retransmissions Adaptive terhadap Baseline:
+-93.5818% (penurunan).
+
+Temuan:
+- Throughput TCP pada kedua metode sama, yaitu 20 Mbps.
+- Adaptive menghasilkan rata-rata retransmission TCP lebih rendah.
+- Hasil Normal menunjukkan perbedaan pada retransmission, bukan
+  peningkatan throughput TCP.
+
+Catatan:
+- Tidak ada metrik UDP Normal yang dimasukkan ke rekap karena tidak
+  tersedia pengukuran UDP Normal yang tervalidasi dalam dataset utama.
+- Jangan menyimpulkan peningkatan throughput pada skenario Normal.
+
+----------------------------------------------------------------------
+3.2 CONGESTION SCENARIO
+----------------------------------------------------------------------
+
+Metrik                         Baseline             Adaptive
+TCP throughput (Mbps)          20.00 +/- 0.00        20.00 +/- 0.00
+TCP retransmissions             719.80 +/- 222.52     172.00 +/- 96.32
+UDP receiver throughput (Mbps)  27.84 +/- 0.26        35.00 +/- 0.00
+UDP datagram loss (%)            20.030153 +/- 0.758259 0.027084 +/- 0.020551
+UDP jitter (ms)                  0.5572 +/- 0.192619  0.1502 +/- 0.043471
+
+Perubahan Adaptive terhadap Baseline:
+- TCP retransmissions: turun 76.1045%.
+- UDP receiver throughput: naik 25.7184%.
+- UDP datagram loss: turun 99.8648%.
+- UDP jitter: turun 73.0438%.
+
+Temuan:
+- Throughput TCP tetap 20 Mbps pada kedua metode.
+- Pada pengujian congestion, Adaptive menunjukkan rata-rata
+  retransmission TCP lebih rendah.
+- UDP receiver throughput Adaptive mencapai rata-rata 35 Mbps,
+  dibandingkan 27.84 Mbps pada Baseline.
+- Rata-rata UDP datagram loss dan jitter lebih rendah pada Adaptive.
+
+Bukti perilaku controller:
+- Run01: satu PATH_MIGRATION forward dari A ke B; downstream flow,
+  source flow, cleanup, dan queue completion terkonfirmasi.
+  migration_elapsed_ns = 9,525,134 (sekitar 9.525 ms).
+- Run02: tidak ditemukan PATH_MIGRATION. Log memperlihatkan
+  ADAPTIVE_SELECT, FLOW_PATH_PIN, serta MIGRATION_BLOCKED_CAPACITY.
+  Proyeksi utilisasi jalur kandidat melampaui batas kapasitas yang
+  ditetapkan controller.
+- Run03: satu PATH_MIGRATION dari A ke B; downstream flow, source flow,
+  cleanup, dan queue completion terkonfirmasi.
+  migration_elapsed_ns = 16,860,887 (sekitar 16.861 ms).
+- Run04: tidak ditemukan PATH_MIGRATION. Log memperlihatkan
+  ADAPTIVE_SELECT, FLOW_PATH_PIN, serta MIGRATION_BLOCKED_CAPACITY.
+  Proyeksi utilisasi jalur kandidat tetap melampaui batas kapasitas.
+- Run05: satu PATH_MIGRATION dari A ke B; downstream flow, source flow,
+  cleanup, dan queue completion terkonfirmasi.
+  migration_elapsed_ns = 15,534,212 (sekitar 15.534 ms).
+
+Dengan demikian, bukti PATH_MIGRATION dan penyelesaian MBB ditemukan
+pada 3 dari 5 run Adaptive Congestion (Run01, Run03, Run05).
+Run02 dan Run04 menunjukkan keputusan capacity guard yang menahan
+migrasi; keduanya tidak boleh dilaporkan sebagai migrasi jalur yang
+berhasil.
+
+Angka migration_elapsed_ns merupakan pengukuran sisi controller
+berdasarkan implementasi log yang tersedia. Angka tersebut bukan
+pengukuran end-to-end convergence time jaringan.
+
+Catatan pengukuran:
+- UDP loss dihitung dari datagram terkirim dan diterima, bukan dari
+  retransmission TCP.
+- UDP jitter adalah metrik jitter dari hasil iperf3.
+- UDP loss, TCP retransmissions, dan UDP jitter adalah metrik berbeda
+  dan tidak boleh digabung menjadi satu ukuran loss.
+
+----------------------------------------------------------------------
+3.3 DISRUPTION SCENARIO
+----------------------------------------------------------------------
+
+Metrik                         Baseline             Adaptive
+TCP throughput (Mbps)          20.00 +/- 0.00        20.00 +/- 0.00
+TCP retransmissions             4726.80 +/- 539.04    37.20 +/- 50.48
+ICMP packet loss (%)            11.091136 +/- 0.102222 0.000000 +/- 0.000000
+Average RTT (ms)                 2.1212 +/- 0.281777  2.4594 +/- 0.089690
+Full-period successive RTT
+variation (ms)                   0.556853 +/- 0.086366 0.635725 +/- 0.066464
+Link-down injection duration
+(seconds)                       20.491236 +/- 0.211727 20.363504 +/- 0.014813
+
+Perubahan Adaptive terhadap Baseline:
+- TCP retransmissions: turun 99.2130%.
+- ICMP packet loss: turun 100% berdasarkan rata-rata pengukuran.
+- Average RTT: naik 15.9438%.
+- Full-period successive RTT variation: naik 14.1638%.
+- Link-down injection duration: turun 0.6233%; angka ini merupakan
+  deskripsi durasi injeksi gangguan, bukan klaim peningkatan performa.
+
+Pengukuran successive RTT variation selama outage:
+- Baseline: tidak tersedia pasangan RTT valid untuk dihitung (n=0).
+- Adaptive: 0.868006 +/- 0.160825 ms (n=5).
+
+Temuan:
+- Adaptive memiliki retransmission TCP jauh lebih rendah.
+- Pengukuran ICMP menunjukkan packet loss rata-rata turun dari sekitar
+  11.09% pada Baseline menjadi 0% pada Adaptive.
+- Average RTT Adaptive lebih tinggi daripada Baseline pada pengukuran
+  full period.
+- Full-period successive RTT variation Adaptive juga lebih tinggi.
+- Oleh karena itu, hasil Disruption memperlihatkan trade-off:
+  retransmission dan ICMP loss lebih rendah, tetapi average RTT dan
+  successive RTT variation full-period tidak lebih baik.
+
+Bukti failover:
+- Bukti mekanisme failover/MBB Adaptive ditemukan pada 5 dari 5 run.
+- Klaim keberhasilan ini didasarkan pada bukti pengujian dan log
+  per-run yang telah diaudit.
+- Link-down injection duration bukan waktu konvergensi jaringan.
+- Nilai outage successive RTT variation Baseline tidak dapat
+  dibandingkan langsung dengan Adaptive karena Baseline tidak memiliki
+  pasangan RTT valid selama outage.
+
+Catatan metrik:
+- ICMP packet loss dihitung dari jumlah paket ping terkirim dan
+  diterima pada masing-masing run.
+- Average RTT, ping mdev, sample SD antar-run, dan successive RTT
+  variation merupakan ukuran yang berbeda.
+- Jangan menyebut ping mdev sebagai sample SD antar-run.
+- Jangan menyebut successive RTT variation sebagai ICMP packet loss.
+
+======================================================================
+4. RANGKUMAN PERBANDINGAN ANTARSKENARIO
+======================================================================
+
+NORMAL:
+- Throughput TCP tidak berubah.
+- Retransmission TCP lebih rendah pada Adaptive.
+
+CONGESTION:
+- Throughput TCP tidak berubah.
+- Retransmission TCP lebih rendah.
+- UDP receiver throughput lebih tinggi.
+- UDP datagram loss dan jitter lebih rendah.
+- MBB PATH_MIGRATION terkonfirmasi pada 3 dari 5 run Adaptive.
+- Dua run lain menunjukkan capacity guard menahan migrasi.
+
+DISRUPTION:
+- Throughput TCP tidak berubah.
+- Retransmission TCP jauh lebih rendah.
+- ICMP packet loss turun menjadi 0% pada hasil Adaptive.
+- Average RTT dan full-period successive RTT variation lebih tinggi
+  pada Adaptive.
+- Bukti failover/MBB terkonfirmasi pada 5 dari 5 run Adaptive.
+
+Tidak dibuat satu skor agregat untuk menyatukan seluruh metrik.
+Throughput, retransmission, packet loss, jitter, RTT, dan variasi RTT
+memiliki satuan serta arah interpretasi yang berbeda.
+
+======================================================================
+5. VALIDASI TAMBAHAN DI LUAR 30 RUN UTAMA
+======================================================================
+
+Validasi tambahan disimpan pada:
+results/V543_ADAPTIVE/Followup_Metrics_20261205/
+
+Berkas dan bukti penting:
+- capture_h1_h2_icmp_validation_20261205.log
+- capture_h1_h2_icmp_validation_manual_20261205.pcap
+- capture_h1_h2_tcp_validation_20261205.pcap
+- capture_tcp_validation_metadata_20261205.txt
+- wireshark_tcp_throughput_h1_h2_validation_20261205.pdf
+- wireshark_tcp_throughput_graph_metadata_20261205.txt
+- controller_resources_active_60s.log
+- controller_resources_idle_60s.log
+- iperf3_active_tcp_20M_60s.log
+- rtt_h1_h2_normal_100_packets.log
+- followup_metrics_summary.txt
+
+Validasi TCP tambahan:
+- Aliran: H1 10.0.0.1:56928 ke H2 10.0.0.2:5201.
+- Durasi PCAP dari paket pertama sampai terakhir: 20.036547 detik.
+- Total paket PCAP yang dilaporkan tcpdump: 215,223.
+- Paket pada arah H1 ke H2: 165,250.
+- Paket pada arah H2 ke H1: 49,946.
+- Total paket untuk percakapan dua arah tersebut: 215,196.
+- Hasil iperf3 tambahan: sender 96 Mbps / 229 MB; receiver
+  95.5 Mbps / 228 MB; 63 TCP retransmissions.
+
+Perbedaan jumlah byte antara Wireshark/PCAP dan iperf3 perlu dipahami
+sebagai perbedaan lapisan pengukuran dan accounting. Jangan menyamakan
+bytes pada level packet capture dengan application payload iperf3.
+
+SHA256 PCAP TCP:
+19825a5c53334afa0261de99f235ddbb84d285feaf2ef6bd320e8345253db5db
+
+SHA256 PCAP ICMP:
+12e5f04fc644d963bd170e6523dc15d686c2cf31f4ef0f0b8b6b62b16248689c
+
+SHA256 laporan PDF Wireshark:
+7c3f4a5fb58dfd2343b4a267aca788349077cbfd56c642f6b80ea06f4e1c724b
+
+Validasi resource controller/host selama pengamatan 60 detik:
+- Controller CPU idle: mean 0.082%, SD 0.277%.
+- Controller CPU active: mean 0.148%, SD 0.401%.
+- Controller RES idle: sekitar 59.918 MiB.
+- Controller RES active: sekitar 59.927 MiB.
+- Host CPU used idle: 1.252%.
+- Host CPU used active: 9.364%.
+- Host memory used idle: 2023.777 MiB.
+- Host memory used active: 2025.495 MiB.
+
+Catatan:
+- Pengukuran resource 60 detik adalah validasi tambahan, bukan
+  overhead controller untuk seluruh 30 run.
+- Pengujian TCP 20 detik dan 60 detik pada folder Followup_Metrics
+  tidak dihitung sebagai pengulangan utama.
+- Bukti tambahan tidak boleh digabung ke perhitungan mean dan SD
+  eksperimen utama.
+
+======================================================================
+6. AUDIT INTEGRITAS DATA DAN CHECKSUM
+======================================================================
+
+NORMAL:
+- Baseline SHA256SUMS_BASELINE.txt: 6 dari 6 entri OK.
+- Adaptive SHA256SUMS_ADAPTIVE_FINAL.txt: 14 dari 14 entri OK.
+- Manifest Adaptive sebelumnya SHA256SUMS_ADAPTIVE.txt:
+  13 dari 13 entri OK.
+- Berkas incomplete Normal Baseline run04 dipertahankan; pengukuran
+  utama menggunakan file rerun yang selesai.
+
+CONGESTION:
+- Lima run Baseline dan lima run Adaptive telah diaudit.
+- File log, snapshot, dan file tc yang dimasukkan ke manifest per-run
+  menunjukkan hasil checksum OK.
+- Berkas perbandingan derived CSV dan statistik telah dibuat dan
+  diverifikasi.
+
+DISRUPTION:
+- Baseline aggregate manifest SHA256SUMS_BASELINE_FINAL.txt:
+  78 entri valid.
+- Baseline Run01 memiliki manifest per-run lama yang kosong.
+  Manifest perbaikan SHA256SUMS_BASELINE_RUN01_REPAIR.txt berisi
+  12 entri dan seluruhnya OK.
+- Run02 sampai Run05 Baseline: masing-masing 11 entri OK.
+- Run01 sampai Run05 Adaptive: masing-masing 12 entri OK.
+- Manifest audit tambahan Adaptive Run02 sampai Run05:
+  masing-masing 2 entri OK.
+- Berkas perbandingan derived CSV dan statistik telah diverifikasi.
+
+FOLLOWUP METRICS:
+- SHA256SUMS_COMPLETE_20261205.txt memuat 11 artefak sumber.
+- Seluruh entri pada manifest tersebut telah diverifikasi OK.
+
+DERIVED DATA:
+- Normal:
+  normal_comparison_derived_20261205.csv
+  normal_comparison_statistics_20261205.txt
+  SHA256SUMS_DERIVED_20261205.txt
+- Congestion:
+  congestion_comparison_derived_20261205.csv
+  congestion_comparison_statistics_20261205.txt
+  SHA256SUMS_DERIVED_20261205.txt
+- Disruption:
+  disruption_comparison_derived_20261205.csv
+  disruption_comparison_statistics_20261205.txt
+  SHA256SUMS_COMPARISON_20261205.txt
+
+SCENARIO COMPARISON V1:
+- SCENARIO_COMPARISON_V543_20261205.csv
+- SCENARIO_COMPARISON_V543_20261205.txt
+- SHA256SUMS_SCENARIO_COMPARISON_20261205.txt
+- Dipertahankan sebagai versi sebelumnya.
+
+SCENARIO COMPARISON REV2:
+- SCENARIO_COMPARISON_V543_REV2_20261205.csv
+- SCENARIO_COMPARISON_V543_REV2_20261205.txt
+- SHA256SUMS_SCENARIO_COMPARISON_REV2_20261205.txt
+- CSV SHA256:
+  0ccb37611f2f7a1bdb98673e618faef9d3564414fecb733abef24207527def65
+- TXT SHA256:
+  312105b56657b3302dca6385288fab89856cd41e39006c7fa4a171da8117f99d
+- Kedua file REV2 telah diverifikasi OK.
+
+MASTER REKAP V1:
+- MASTER_REKAP_V543_20261205.txt
+- SHA256:
+  4d8c327743ef39fb3aba00e1e6993d5a4a0bd5098b31698e11e981de379339fa
+- Dipertahankan sebagai versi sebelumnya dan tidak ditimpa.
+
+======================================================================
+7. BATASAN INTERPRETASI DAN VALIDITAS KESIMPULAN
+======================================================================
+
+1. Hasil merupakan pengukuran pada topologi dan lingkungan eksperimen
+   GNS3/OVS/Ryu yang digunakan. Generalisasi ke jaringan produksi harus
+   dilakukan secara hati-hati.
+
+2. Setiap kombinasi skenario dan metode memiliki lima pengulangan.
+   Mean dan sample SD disajikan sebagai statistik deskriptif.
+   Dokumen ini tidak menyatakan signifikansi statistik karena uji
+   inferensial, confidence interval, dan p-value tidak menjadi dasar
+   angka pada rekap ini.
+
+3. Throughput TCP 20 Mbps yang sama pada ketiga skenario tidak boleh
+   diklaim sebagai peningkatan throughput Adaptive.
+
+4. Pada Congestion, keputusan controller untuk tidak memigrasikan flow
+   pada Run02 dan Run04 merupakan temuan perilaku capacity guard.
+   Dua run tersebut bukan bukti PATH_MIGRATION berhasil.
+
+5. Durasi migration_elapsed_ns yang tercatat pada log controller bukan
+   end-to-end convergence time.
+
+6. Link-down injection duration bukan waktu pemulihan jaringan.
+   Jangan menggunakan metrik tersebut sebagai pengganti convergence
+   time atau failover time.
+
+7. Pada Disruption, Adaptive memperlihatkan perbaikan besar pada TCP
+   retransmissions dan ICMP packet loss, tetapi average RTT dan
+   successive RTT variation full-period lebih tinggi. Trade-off ini
+   harus dilaporkan, bukan dihilangkan.
+
+8. Baseline outage successive RTT variation tidak tersedia karena tidak
+   ada pasangan RTT valid. Nilainya N/A, bukan nol.
+
+9. TCP retransmissions, UDP datagram loss, ICMP packet loss, jitter,
+   RTT, dan successive RTT variation merupakan metrik berbeda.
+
+10. Pengukuran tambahan pada Followup_Metrics bukan bagian dari 30 run
+    eksperimen utama dan tidak boleh dicampurkan ke statistik utama.
+
+11. Tidak dibuat klaim bahwa semua aliran pada setiap run berpindah
+    jalur. Klaim migrasi harus mengikuti bukti PATH_MIGRATION,
+    instalasi flow, barrier, cleanup, dan hasil audit per-run.
+
+12. Persentase perubahan adalah perbandingan deskriptif mean Adaptive
+    terhadap mean Baseline; bukan bukti signifikansi statistik.
+
+======================================================================
+8. KESIMPULAN SEMENTARA BERDASARKAN DATA YANG DIAUDIT
+======================================================================
+
+Berdasarkan hasil eksperimen utama yang tersedia:
+
+- Dalam kondisi Normal, Adaptive mempertahankan throughput TCP yang
+  sama dengan Baseline dan menghasilkan rata-rata TCP retransmissions
+  lebih rendah.
+
+- Dalam kondisi Congestion, Adaptive menghasilkan TCP retransmissions
+  lebih rendah, UDP receiver throughput lebih tinggi, serta UDP loss
+  dan jitter lebih rendah. Akan tetapi, migrasi jalur terkonfirmasi
+  hanya pada 3 dari 5 run Adaptive; dua run lainnya menunjukkan
+  keputusan capacity guard untuk menahan migrasi.
+
+- Dalam kondisi Disruption, Adaptive menghasilkan TCP retransmissions
+  lebih rendah dan ICMP packet loss 0% pada pengukuran yang dilakukan.
+  Bukti failover/MBB tersedia pada 5 dari 5 run Adaptive. Namun,
+  average RTT dan successive RTT variation full-period lebih tinggi
+  daripada Baseline, sehingga terdapat trade-off pada aspek latency
+  dan variasi RTT.
+
+Secara keseluruhan, data mendukung adanya manfaat Adaptive Load
+Balancing pada metrik reliabilitas trafik tertentu dalam lingkungan
+eksperimen ini. Kesimpulan akhir penelitian tetap perlu menjelaskan
+trade-off latency, perilaku capacity guard, keterbatasan pengujian,
+serta bukti migrasi per-run.
+
+======================================================================
+9. DAFTAR BERKAS ACUAN UTAMA
+======================================================================
+
+Ringkasan per skenario:
+- Normal_Scenario_20261205/
+- Congestion_Scenario_20261205/
+- Disruption_Scenario_20261205/
+
+Perbandingan antar skenario:
+- SCENARIO_COMPARISON_V543_REV2_20261205.csv
+- SCENARIO_COMPARISON_V543_REV2_20261205.txt
+- SHA256SUMS_SCENARIO_COMPARISON_REV2_20261205.txt
+
+Validasi tambahan:
+- Followup_Metrics_20261205/
+
+Rekap sebelumnya:
+- MASTER_REKAP_V543_20261205.txt
+- MASTER_REKAP_V543_20261205.sha256
+
+Catatan akhir:
+Dokumen ini merupakan konsolidasi hasil dan audit berdasarkan artefak
+eksperimen yang telah dicatat. Jika ada koreksi pada data sumber,
+perubahan harus dibuat sebagai versi baru dengan jejak audit yang
+jelas; jangan mengubah diam-diam file sumber atau versi rekap terdahulu.
+
+======================================================================
+AKHIR MASTER REKAP V543 REV2
+======================================================================

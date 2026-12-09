@@ -1,0 +1,54 @@
+RUN03 V5.4.3 ADAPTIVE + MBB
+Tanggal: 5 Desember 2026
+
+TCP H1 -> H2:
+Duration: 180 seconds
+Transfer: 429 MB
+Average throughput: 20.0 Mbps
+Total retransmissions: 195
+
+UDP H3 -> H2:
+Duration: 120 seconds
+Transfer sender: 501 MB
+Transfer receiver: 500 MB
+Throughput: 35.0 Mbps
+Receiver jitter: 0.149 ms
+Receiver packet loss: 167/362574 (0.046%)
+
+Congestion:
+Path A capacity: 50 Mbps
+Observed utilization: 100%
+TBF overlimits Path A: 85159
+
+MBB:
+Flow: TCP sport=59942 dport=5201
+Direction: forward
+Old path: A
+New path: B
+Downstream barrier: confirmed
+Source barrier: confirmed
+Old path cleanup: confirmed
+Cleanup queue: empty
+Migration-to-cleanup duration: 11.749544 ms
+
+Stale-hop fallback:
+Fallback events: 21
+Mechanism: PacketOut
+Switch: S4
+Old path packet ingress: port 1
+Fallback output: port 3
+
+TCP retransmission analysis:
+0-30 s: 0
+30-60 s: 1
+60-90 s: 98
+90-120 s: 57
+120-150 s: 28
+150-180 s: 11
+Total: 195
+
+Interpretation:
+MBB control-plane migration and cleanup were confirmed.
+TCP throughput recovered to approximately 20 Mbps after migration.
+The transition was not demonstrated to be interruption-free.
+Retransmissions cannot all be attributed to MBB.

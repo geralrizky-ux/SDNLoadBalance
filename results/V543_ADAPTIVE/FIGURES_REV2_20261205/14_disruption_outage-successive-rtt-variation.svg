@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<title>Disruption | Outage successive RTT variation</title>
+<desc>Baseline and Adaptive bar chart showing mean and sample standard deviation, generated from the REV2 scenario comparison CSV.</desc>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#202938}
+.title{font-size:38px;font-weight:700}
+.subtitle{font-size:23px;fill:#455468}
+.tick{font-size:21px;fill:#4b5563}
+.category{font-size:27px;font-weight:600}
+.value{font-size:21px;font-weight:600}
+.note{font-size:19px;fill:#455468}
+.axis{stroke:#303846;stroke-width:2}
+.grid{stroke:#dce2e9;stroke-width:1.5}
+</style>
+<text x="800.0" y="70" text-anchor="middle" class="title">Disruption | Outage successive RTT variation</text>
+<text x="800.0" y="112" text-anchor="middle" class="subtitle">Mean ± sample SD | Adaptive and Baseline | n = 5 per method</text>
+<text x="800.0" y="150" text-anchor="middle" class="subtitle">Adaptive vs Baseline change: N/A</text>
+<line x1="250" y1="700.00" x2="1500" y2="700.00" class="grid"/>
+<text x="228" y="707.00" text-anchor="end" class="tick">0.00</text>
+<line x1="250" y1="598.00" x2="1500" y2="598.00" class="grid"/>
+<text x="228" y="605.00" text-anchor="end" class="tick">0.26</text>
+<line x1="250" y1="496.00" x2="1500" y2="496.00" class="grid"/>
+<text x="228" y="503.00" text-anchor="end" class="tick">0.51</text>
+<line x1="250" y1="394.00" x2="1500" y2="394.00" class="grid"/>
+<text x="228" y="401.00" text-anchor="end" class="tick">0.77</text>
+<line x1="250" y1="292.00" x2="1500" y2="292.00" class="grid"/>
+<text x="228" y="299.00" text-anchor="end" class="tick">1.03</text>
+<line x1="250" y1="190.00" x2="1500" y2="190.00" class="grid"/>
+<text x="228" y="197.00" text-anchor="end" class="tick">1.29</text>
+<line x1="250" y1="190" x2="250" y2="700" class="axis"/>
+<line x1="250" y1="700" x2="1500" y2="700" class="axis"/>
+<text x="75" y="445.0" text-anchor="middle" class="category" transform="rotate(-90 75 445.0)">ms</text>
+<text x="570" y="445.0" text-anchor="middle" font-size="34" font-weight="700" fill="#6b7280">N/A</text>
+<text x="570" y="483.0" text-anchor="middle" font-size="19" fill="#6b7280">n = 0</text>
+<text x="570" y="750" text-anchor="middle" class="category">Baseline</text>
+<text x="570" y="785" text-anchor="middle" class="tick">n = 0</text>
+<rect x="1050.0" y="355.78" width="260" height="344.22" fill="#D97835" rx="5"/>
+<line x1="1180" y1="292.00" x2="1180" y2="419.56" stroke="#202938" stroke-width="4"/>
+<line x1="1156" y1="292.00" x2="1204" y2="292.00" stroke="#202938" stroke-width="4"/>
+<line x1="1156" y1="419.56" x2="1204" y2="419.56" stroke="#202938" stroke-width="4"/>
+<text x="1180" y="274.00" text-anchor="middle" class="value">0.868 ± 0.161</text>
+<text x="1180" y="750" text-anchor="middle" class="category">Adaptive</text>
+<text x="1180" y="785" text-anchor="middle" class="tick">n = 5</text>
+<text x="800.0" y="835" text-anchor="middle" class="note">Figure 14 | Source: SCENARIO_COMPARISON_V543_REV2_20261205.csv</text>
+<text x="800.0" y="880" text-anchor="middle" class="note">Baseline: N/A — no valid RTT pairs during outage.</text>
+<text x="800.0" y="910" text-anchor="middle" class="note">Only the Adaptive measurement is plotted; no between-method comparison is possible.</text>
+<text x="800.0" y="940" text-anchor="middle" class="note">RTT variation is distinct from packet loss and average RTT.</text>
+</svg>

@@ -1,0 +1,47 @@
+DISRUPTION - RTT JITTER ANALYSIS
+Definition: mean absolute successive RTT variation
+Only consecutive ICMP sequence numbers are paired.
+Missing ICMP replies are not treated as RTT samples.
+Outage period: link-down timestamp until restoration.
+
+===== BASELINE =====
+Full 180-second test
+Valid runs: 5/5
+Mean across valid runs: 0.556853 ms
+Sample SD: 0.086366 ms
+Minimum: 0.425133 ms
+Maximum: 0.655152 ms
+
+During link outage
+Valid runs: 0/5
+Mean: N/A (tidak ada pasangan RTT valid)
+Sample SD: N/A
+Minimum: N/A
+Maximum: N/A
+
+===== ADAPTIVE =====
+Full 180-second test
+Valid runs: 5/5
+Mean across valid runs: 0.635725 ms
+Sample SD: 0.066464 ms
+Minimum: 0.556909 ms
+Maximum: 0.710526 ms
+
+During link outage
+Valid runs: 5/5
+Mean across valid runs: 0.868006 ms
+Sample SD: 0.160825 ms
+Minimum: 0.681300 ms
+Maximum: 1.103000 ms
+
+PER-RUN RESULTS
+Baseline Run01: full=0.607018 ms (788 pairs); outage=N/A (0 pairs)
+Baseline Run02: full=0.655152 ms (788 pairs); outage=N/A (0 pairs)
+Baseline Run03: full=0.539354 ms (789 pairs); outage=N/A (0 pairs)
+Baseline Run04: full=0.425133 ms (789 pairs); outage=N/A (0 pairs)
+Baseline Run05: full=0.557608 ms (786 pairs); outage=N/A (0 pairs)
+Adaptive Run01: full=0.640918 ms (893 pairs); outage=1.103000 ms (100 pairs)
+Adaptive Run02: full=0.556909 ms (893 pairs); outage=0.770100 ms (100 pairs)
+Adaptive Run03: full=0.710526 ms (893 pairs); outage=0.928600 ms (100 pairs)
+Adaptive Run04: full=0.689150 ms (894 pairs); outage=0.857030 ms (101 pairs)
+Adaptive Run05: full=0.581120 ms (893 pairs); outage=0.681300 ms (100 pairs)

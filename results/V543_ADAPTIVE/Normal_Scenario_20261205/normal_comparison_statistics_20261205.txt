@@ -1,0 +1,22 @@
+NORMAL SCENARIO - STATISTICAL SUMMARY
+Source: original per-run TCP iPerf3 logs
+Sample size: 5 per method
+SD: sample standard deviation (n-1)
+
+TCP throughput (Mbps)
+  Baseline: mean=20.000000, SD=0.000000
+  Adaptive: mean=20.000000, SD=0.000000
+
+TCP transfer (MBytes)
+  Baseline: mean=143.000000, SD=0.000000
+  Adaptive: mean=143.000000, SD=0.000000
+
+TCP retransmissions
+  Baseline: mean=193.200000, SD=136.136696
+  Adaptive: mean=12.400000, SD=18.981570
+
+ADAPTIVE CHANGE RELATIVE TO BASELINE
+TCP retransmission reduction: 93.5818%
+
+Note: Results are derived from original logs.
+Normal scenario statistics do not include UDP metrics.

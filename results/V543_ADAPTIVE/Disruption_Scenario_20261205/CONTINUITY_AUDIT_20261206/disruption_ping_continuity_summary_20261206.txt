@@ -1,0 +1,32 @@
+DISRUPTION — ICMP CONTINUITY AUDIT
+Date: 6 December 2026
+
+Maximum ICMP inter-reply gap (last successful reply before the
+link-down marker through the first successful reply after the
+link-up marker):
+
+Baseline: n=5, mean=20.671118 s, sample SD=0.237523 s, min=20.437137 s, max=21.070417 s
+Adaptive: n=5, mean=0.228793 s, sample SD=0.026934 s, min=0.208734 s, max=0.260650 s
+
+Absolute mean gap difference: 20.442325 s
+Adaptive relative mean gap reduction: 98.8932%
+
+ICMP responses inside the link marker interval:
+Baseline: per-run=[0, 0, 0, 0, 0]; total=0 across 5 runs
+Adaptive: per-run=[101, 101, 101, 102, 101]; total=506 across 5 runs
+
+Interpretation and limitations:
+1. This metric measures the largest observed interval between
+   consecutive successful ICMP replies around the disruption window.
+2. It is not exact controller detection latency, network convergence
+   time, or end-to-end recovery time.
+3. Link markers bracket shell commands: link-down marker is written
+   before the interface-down command; link-up marker is written
+   after the interface-up command. Marker interval is not exact
+   physical interface-down duration.
+4. The ping logs use epoch timestamps and the timeline uses UTC ISO
+   timestamps; both are compared on the same Unix time basis.
+5. The source experiment logs are read-only inputs. These derived
+   results are supplementary and do not replace original metrics.
+
+Source files: five Baseline and five Adaptive timeline/ping pairs.

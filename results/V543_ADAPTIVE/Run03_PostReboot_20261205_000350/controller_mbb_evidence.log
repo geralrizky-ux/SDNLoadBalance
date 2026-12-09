@@ -1,0 +1,31 @@
+4274:BACKGROUND_UDP_INSTALL_CONFIRMED flow=H3 dpids=[117067465645124, 68220292867908] src=10.0.0.3 dst=10.0.0.2 sport=49619 dport=5202
+4275:BACKGROUND_UDP_FORWARD flow=H3 direction=forward dpid=00006a78e4b45c44 in=3 out=2
+4283:BACKGROUND_UDP_INSTALL_CONFIRMED flow=H3 dpids=[68220292867908, 117067465645124] src=10.0.0.2 dst=10.0.0.3 sport=5202 dport=49619
+4284:BACKGROUND_UDP_FORWARD flow=H3 direction=reverse dpid=00003e0bc652a744 in=3 out=1
+4341:PATH_MIGRATION direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=59942 dport=5201 old=A new=B old_util=100.0% new_util=0.0% old_score=1.000 new_score=0.014 wall_ns=1796429188258192413 mono_ns=2630263682341
+4363:MBB_DOWNSTREAM_CONFIRMED direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=59942 dport=5201 dpids=[262393327782725, 68220292867908] wall_ns=1796429188264661285 mono_ns=2630270154353
+4368:MBB_SOURCE_CONFIRMED direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=59942 dport=5201 dpid=00005e8ad40ab841 wall_ns=1796429188266359757 mono_ns=2630271852775
+4369:MBB_CLEANUP_QUEUED direction=forward reason=old_path_cleanup src=10.0.0.1 dst=10.0.0.2 proto=6 sport=59942 dport=5201
+4375:MBB_CLEANUP_RETRY_CONFIRMED direction=forward reason=old_path_cleanup src=10.0.0.1 dst=10.0.0.2 proto=6 sport=59942 dport=5201 dpids=[117067465645124, 68220292867908] wall_ns=1796429188269911107 mono_ns=2630275404115
+4376:MBB_CLEANUP_QUEUE_EMPTY src=10.0.0.1 dst=10.0.0.2 proto=6 sport=59942 dport=5201 wall_ns=1796429188269940557 mono_ns=2630275431885 migration_elapsed_ns=11749544
+4559:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.847Mbps projected_util=113.7% limit=85.0%
+4574:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.814Mbps projected_util=113.6% limit=85.0%
+4589:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=22.294Mbps projected_util=116.5% limit=85.0%
+4604:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=21.268Mbps projected_util=114.7% limit=85.0%
+4619:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.807Mbps projected_util=113.6% limit=85.0%
+4634:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.832Mbps projected_util=113.7% limit=85.0%
+4650:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.821Mbps projected_util=113.7% limit=85.0%
+4665:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=21.209Mbps projected_util=114.4% limit=85.0%
+4680:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.832Mbps projected_util=113.7% limit=85.0%
+4695:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.816Mbps projected_util=113.6% limit=85.0%
+4710:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=21.085Mbps projected_util=114.2% limit=85.0%
+4725:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.944Mbps projected_util=113.9% limit=85.0%
+4726:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.944Mbps projected_util=113.9% limit=85.0%
+4741:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.801Mbps projected_util=113.7% limit=85.0%
+4756:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.840Mbps projected_util=113.7% limit=85.0%
+4774:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=21.208Mbps projected_util=114.4% limit=85.0%
+4796:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.819Mbps projected_util=113.7% limit=85.0%
+4804:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.828Mbps projected_util=113.8% limit=85.0%
+4816:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=21.201Mbps projected_util=114.4% limit=85.0%
+4851:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.814Mbps projected_util=113.7% limit=85.0%
+4875:MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=7.666Mbps projected_util=87.3% limit=85.0%

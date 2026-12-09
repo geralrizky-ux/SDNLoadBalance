@@ -1,0 +1,19 @@
+DISRUPTION SCENARIO - TOPOLOGY MAP
+
+Path A:
+H1 -> S1 eth3
+S1 eth1 (OF port 1) -> S2 eth1 (OF port 1)
+S2 eth2 (OF port 2) -> S4 eth1 (OF port 1)
+S4 eth3 -> H2
+
+Path B:
+H1 -> S1 eth3
+S1 eth2 (OF port 2) -> S3 eth1 (OF port 1)
+S3 eth2 (OF port 2) -> S4 eth2 (OF port 2)
+S4 eth3 -> H2
+
+Planned failure:
+S2 eth2 / OpenFlow port 2
+Peer: S4 eth1 / OpenFlow port 1
+
+Path B must remain operational during the failure.

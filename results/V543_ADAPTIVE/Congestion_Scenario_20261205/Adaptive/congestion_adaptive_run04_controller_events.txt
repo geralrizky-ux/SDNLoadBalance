@@ -1,0 +1,52 @@
+ADAPTIVE_SELECT direction=forward path=B util_est=0.0% delay_est=2.00ms score=0.014 reason=near_tie
+FLOW_PATH_PIN direction=forward path=B src=10.0.0.1 dst=10.0.0.2 proto=6 sport=57010 dport=5201
+ADAPTIVE_SELECT direction=reverse path=A util_est=0.0% delay_est=2.00ms score=0.014 reason=near_tie
+FLOW_PATH_PIN direction=reverse path=A src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=57010
+ADAPTIVE_SELECT direction=forward path=B util_est=0.0% delay_est=2.00ms score=0.014 reason=near_tie
+FLOW_PATH_PIN direction=forward path=B src=10.0.0.1 dst=10.0.0.2 proto=6 sport=57020 dport=5201
+ADAPTIVE_SELECT direction=reverse path=A util_est=0.0% delay_est=2.00ms score=0.014 reason=near_tie
+FLOW_PATH_PIN direction=reverse path=A src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=57020
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=21.186Mbps projected_util=114.4% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.831Mbps projected_util=113.7% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.815Mbps projected_util=113.7% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=21.182Mbps projected_util=114.3% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.837Mbps projected_util=113.7% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.865Mbps projected_util=113.8% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.823Mbps projected_util=113.7% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=21.183Mbps projected_util=114.3% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.837Mbps projected_util=113.8% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.839Mbps projected_util=113.8% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=21.174Mbps projected_util=114.4% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.837Mbps projected_util=113.6% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.829Mbps projected_util=113.7% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.830Mbps projected_util=113.7% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=21.196Mbps projected_util=114.4% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.822Mbps projected_util=113.7% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.885Mbps projected_util=113.8% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=21.189Mbps projected_util=114.4% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.817Mbps projected_util=113.6% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.820Mbps projected_util=113.7% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=21.294Mbps projected_util=114.6% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.839Mbps projected_util=113.7% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.818Mbps projected_util=113.7% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.821Mbps projected_util=113.6% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=21.204Mbps projected_util=114.4% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.858Mbps projected_util=113.7% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.818Mbps projected_util=113.7% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=21.189Mbps projected_util=114.4% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.838Mbps projected_util=113.7% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.812Mbps projected_util=113.7% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.829Mbps projected_util=113.7% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=21.189Mbps projected_util=114.4% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.806Mbps projected_util=113.6% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.836Mbps projected_util=113.7% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=21.206Mbps projected_util=114.5% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.821Mbps projected_util=113.6% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.834Mbps projected_util=113.7% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=21.190Mbps projected_util=114.5% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.834Mbps projected_util=113.7% limit=85.0%
+MIGRATION_BLOCKED_CAPACITY direction=forward path=A flow_rate=20.824Mbps projected_util=88.4% limit=85.0%
+ADAPTIVE_SELECT direction=forward path=A util_est=0.0% delay_est=2.00ms score=0.014 reason=lower_score
+FLOW_PATH_PIN direction=forward path=A src=10.0.0.1 dst=10.0.0.2 proto=6 sport=57010 dport=5201
+ADAPTIVE_SELECT direction=reverse path=B util_est=0.0% delay_est=2.00ms score=0.014 reason=near_tie
+FLOW_PATH_PIN direction=reverse path=B src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=57010

@@ -1,0 +1,44 @@
+========== VALIDASI RUNNER ==========
+Controller PID 33385 aktif; empat switch terhubung.
+S2 eth2 = up
+S4 eth1 = up
+S3 eth1 = up
+S3 eth2 = up
+S4 eth2 = up
+
+========== TBF SEBELUM ==========
+
+========== MULAI TRAFIK ==========
+Sat Dec  5 10:39:04 AM UTC 2026
+
+========== LINK DOWN S2 ETH2 ==========
+2026-12-05T10:39:29.416513141+0000
+Link ditahan DOWN selama total sekitar 20 detik.
+
+========== RESTORE PATH A ==========
+2026-12-05T10:39:49.930835289+0000
+
+========== MENUNGGU TCP DAN PING ==========
+TCP exit code: 0
+Ping exit code: 0
+
+========== TBF SESUDAH ==========
+
+========== TCP SUMMARY ==========
+[  5] local 10.0.0.1 port 60778 connected to 10.0.0.2 port 5201
+[  5]   0.00-180.00 sec   429 MBytes  20.0 Mbits/sec  4219            sender
+[  5]   0.00-180.01 sec   429 MBytes  20.0 Mbits/sec                  receiver
+iperf Done.
+
+========== PING SUMMARY ==========
+[1796467323.629623] 64 bytes from 10.0.0.2: icmp_seq=885 ttl=64 time=2.70 ms
+[1796467323.836179] 64 bytes from 10.0.0.2: icmp_seq=886 ttl=64 time=2.74 ms
+[1796467324.036796] 64 bytes from 10.0.0.2: icmp_seq=887 ttl=64 time=1.99 ms
+[1796467324.239499] 64 bytes from 10.0.0.2: icmp_seq=888 ttl=64 time=2.89 ms
+
+--- 10.0.0.2 ping statistics ---
+888 packets transmitted, 790 received, 11.036% packet loss, time 180014ms
+rtt min/avg/max/mdev = 1.444/2.541/15.861/0.840 ms
+
+========== CHECKSUM RUN01 ==========
+/home/vboxuser/sdn-project/results/V543_ADAPTIVE/Disruption_Scenario_20261205/Baseline/run_baseline_disruption_run01.sh: line 202: SCRIPT: unbound variable

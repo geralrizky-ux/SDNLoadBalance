@@ -1,0 +1,41 @@
+=== RUN03 PRE-RUN SNAPSHOT ===
+Sat Dec  5 12:03:50 AM UTC 2026
+=== CONTROLLER HASH ===
+2e6067ec66ae9543a9e95351572e47d35d9d98ef02cdc471eda1ecb910ac5523  adaptive_controller_gns3_v5_4_3_adaptive.py
+=== RYU PROCESS ===
+12828 /home/vboxuser/ryu-env/bin/python /home/vboxuser/ryu-env/bin/ryu-manager adaptive_controller_gns3_v5_4_3_adaptive.py
+=== OPENFLOW LISTENING ===
+LISTEN 0      50           0.0.0.0:6633       0.0.0.0:*   
+========== GNS3.OpenVswitch-1 ==========
+tcp:192.168.77.1:6633
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=861.269s, table=0, n_packets=16, n_bytes=1008, priority=0 actions=CONTROLLER:65535
+========== GNS3.S2 ==========
+tcp:192.168.77.1:6633
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=857.568s, table=0, n_packets=29, n_bytes=2086, priority=0 actions=CONTROLLER:65535
+========== GNS3.S3 ==========
+tcp:192.168.77.1:6633
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=858.184s, table=0, n_packets=25, n_bytes=1890, priority=0 actions=CONTROLLER:65535
+========== GNS3.S4 ==========
+tcp:192.168.77.1:6633
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=858.666s, table=0, n_packets=29, n_bytes=2114, priority=0 actions=CONTROLLER:65535
+=== TBF PATH A ===
+qdisc tbf 8001: root refcnt 2 rate 50Mbit burst 128Kb lat 50ms 
+ Sent 1428 bytes 18 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== TBF PATH B ===
+qdisc tbf 8002: root refcnt 2 rate 100Mbit burst 256Kb lat 50ms 
+ Sent 854 bytes 11 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== H2 IPERF3 SERVERS ===
+  367 root      0:00 [iperf3]
+  368 root      0:00 iperf3 -s -p 5201 -D
+  370 root      0:00 [iperf3]
+  371 root      0:00 iperf3 -s -p 5202 -D
+  373 root      0:00 [iperf3]
+  374 root      0:00 iperf3 -s -p 5203 -D
+  376 root      0:00 [iperf3]
+  377 root      0:00 iperf3 -s -p 5204 -D

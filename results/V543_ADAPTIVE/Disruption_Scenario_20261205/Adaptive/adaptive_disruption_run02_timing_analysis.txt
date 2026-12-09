@@ -1,0 +1,18 @@
+ADAPTIVE DISRUPTION RUN02 - TIMING ANALYSIS
+
+Link-down duration: 20.374559315 seconds
+Ping replies before link-down: 126
+Ping replies during link-down: 101
+Ping replies after restoration: 667
+Overall ping packet loss: 0%
+Gap spanning link-down: 0.200558 seconds
+First reply after down marker: 0.100451 seconds
+Gap spanning restoration: 0.197663 seconds
+First reply after restoration marker: 0.038419 seconds
+Maximum reply gap near outage: 0.209857 seconds
+Maximum RTT during link-down: 8.130 ms
+TCP 36436 controller cleanup offset from injection marker: 0.035727926 seconds
+
+Note:
+Cleanup offset is not end-to-end network convergence time.
+Ping results indicate continuity; no ICMP loss was observed.

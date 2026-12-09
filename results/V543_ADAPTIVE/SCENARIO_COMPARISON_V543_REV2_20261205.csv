@@ -1,0 +1,15 @@
+scenario,metric,unit,baseline_n,baseline_mean,baseline_sd,adaptive_n,adaptive_mean,adaptive_sd,adaptive_vs_baseline_change_pct,interpretation
+Normal,TCP throughput,Mbps,5,20.0,0.0,5,20.0,0.0,0.0,Unchanged
+Normal,TCP retransmissions,count,5,193.2,136.13669600809328,5,12.4,18.981570008826985,-93.58178053830227,Adaptive lower
+Congestion,TCP throughput,Mbps,5,20.0,0.0,5,20.0,0.0,0.0,Unchanged
+Congestion,TCP retransmissions,count,5,719.8,222.52460538106791,5,172.0,96.32497080196806,-76.10447346485134,Adaptive lower
+Congestion,UDP receiver throughput,Mbps,5,27.84,0.2607680962081067,5,35.0,0.0,25.718390804597703,Adaptive higher
+Congestion,UDP packet loss,%,5,20.03015312902022,0.7582588822779032,5,0.027084315535792554,0.020551260063234836,-99.86478228418258,Adaptive lower
+Congestion,UDP jitter,ms,5,0.5572,0.1926193136733697,5,0.1502,0.04347067977384297,-73.0437903804738,Adaptive lower
+Disruption,TCP throughput,Mbps,5,20.0,0.0,5,20.0,0.0,0.0,Unchanged
+Disruption,TCP retransmissions,count,5,4726.8,539.0396089342601,5,37.2,50.4846511327948,-99.21299822289922,Adaptive lower
+Disruption,ICMP packet loss,%,5,11.091136079900124,0.10222235423669139,5,0.0,0.0,-100.0,Adaptive lower
+Disruption,Average RTT,ms,5,2.1212,0.2817768620735208,5,2.4594,0.08969002174155158,15.943805393173676,Adaptive higher
+Disruption,Full-period successive RTT variation,ms,5,0.5568529770540538,0.0863657763007535,5,0.6357247144707406,0.06646440103140511,14.163835099516897,Adaptive higher
+Disruption,Link-down injection duration,seconds,5,20.4912357664,0.2117267223399828,5,20.3635044458,0.014812821672734884,-0.6233461078489132,Descriptive only; not classified as improvement.
+Disruption,Outage successive RTT variation,ms,0,,,5,0.8680059405940594,0.16082522131219545,,Not comparable: Baseline has no valid RTT pairs during outage.

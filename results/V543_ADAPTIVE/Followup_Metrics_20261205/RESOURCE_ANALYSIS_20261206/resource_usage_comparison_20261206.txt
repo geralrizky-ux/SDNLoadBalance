@@ -1,0 +1,54 @@
+RESOURCE USAGE ANALYSIS — RYU SDN V5.4.3
+Follow-up validation, 6 December 2026
+Source: 60-second Idle and Active top logs
+Active workload: TCP H1 to H2, target 20 Mbps
+Process PID in source logs: 12828
+Each condition: 61 time snapshots, not 61 independent runs
+
+MEAN +/- SAMPLE SD; MINIMUM; MAXIMUM
+
+Controller CPU (%)
+  Idle:   0.081967 +/- 0.276591; min 0.000000; max 1.000000
+  Active: 0.147541 +/- 0.401500; min 0.000000; max 2.000000
+  Active - Idle: +0.065574 %
+
+Controller MEM (%)
+  Idle:   0.600000 +/- 0.000000; min 0.600000; max 0.600000
+  Active: 0.600000 +/- 0.000000; min 0.600000; max 0.600000
+  Active - Idle: +0.000000 %
+
+Controller RES (MiB)
+  Idle:   59.917969 +/- 0.000000; min 59.917969; max 59.917969
+  Active: 59.927190 +/- 0.003568; min 59.917969; max 59.933594
+  Active - Idle: +0.009221 MiB
+
+Controller VIRT (MiB)
+  Idle:   74.242188 +/- 0.000000; min 74.242188; max 74.242188
+  Active: 74.242188 +/- 0.000000; min 74.242188; max 74.242188
+  Active - Idle: +0.000000 MiB
+
+Host CPU busy (%)
+  Idle:   1.252459 +/- 0.900297; min 0.500000; max 6.100000
+  Active: 9.363934 +/- 1.574382; min 6.500000; max 20.000000
+  Active - Idle: +8.111475 %
+
+Host RAM used (MiB)
+  Idle:   2023.777049 +/- 0.084446; min 2023.700000; max 2023.900000
+  Active: 2025.495082 +/- 1.946572; min 2022.500000; max 2029.500000
+  Active - Idle: +1.718033 MiB
+
+Host RAM used pct (%)
+  Idle:   21.508492 +/- 0.000897; min 21.507673; max 21.509799
+  Active: 21.526751 +/- 0.020688; min 21.494920; max 21.569315
+  Active - Idle: +0.018259 %
+
+INTERPRETATION AND LIMITATIONS
+- Controller CPU and memory refer to the Ryu process identified by PID 12828.
+- Host CPU and RAM are system-wide measurements, not Ryu-only usage.
+- RES is resident memory; VIRT is virtual address space.
+- top CPU readings have limited resolution and are time-sampled.
+- The 61 snapshots per condition are temporal observations from one session.
+- This is one 60-second Idle observation and one 60-second Active observation.
+- Do not present these values as five-run averages or independent-run statistics.
+- Follow-up resource measurements are separate from the 30 main experiments.
+- CPU/memory usage does not measure OpenFlow message-count overhead.

@@ -1,0 +1,11 @@
+mode,run,duration_sec,tcp_transfer_mbytes,tcp_throughput_mbps,tcp_retransmissions,source_log
+Baseline,01,60.0,143.0,20.0,414,normal_baseline_run01.log
+Baseline,02,60.0,143.0,20.0,194,normal_baseline_run02.log
+Baseline,03,60.0,143.0,20.0,64,normal_baseline_run03.log
+Baseline,04,60.0,143.0,20.0,100,normal_baseline_run04_rerun.log
+Baseline,05,60.0,143.0,20.0,194,normal_baseline_run05.log
+Adaptive,01,60.0,143.0,20.0,0,normal_adaptive_run01.log
+Adaptive,02,60.0,143.0,20.0,0,normal_adaptive_run02.log
+Adaptive,03,60.0,143.0,20.0,43,normal_adaptive_run03.log
+Adaptive,04,60.0,143.0,20.0,19,normal_adaptive_run04.log
+Adaptive,05,60.0,143.0,20.0,0,normal_adaptive_run05.log

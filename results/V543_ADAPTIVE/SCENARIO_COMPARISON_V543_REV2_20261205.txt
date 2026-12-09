@@ -1,0 +1,116 @@
+SCENARIO COMPARISON - SDN ADAPTIVE LOAD BALANCING V5.4.3
+REVISION 2 - 2026-12-05
+Source: three per-run derived CSV datasets.
+Mean and sample SD are recalculated from available run-level values.
+
+========================================================
+NORMAL
+========================================================
+TCP throughput
+  Baseline (n=5): 20.000000 ± 0.000000 Mbps
+  Adaptive (n=5): 20.000000 ± 0.000000 Mbps
+  Adaptive relative change: +0.0000%
+  Interpretation: Unchanged
+
+TCP retransmissions
+  Baseline (n=5): 193.200000 ± 136.136696 count
+  Adaptive (n=5): 12.400000 ± 18.981570 count
+  Adaptive relative change: -93.5818%
+  Interpretation: Adaptive lower
+
+========================================================
+CONGESTION
+========================================================
+TCP throughput
+  Baseline (n=5): 20.000000 ± 0.000000 Mbps
+  Adaptive (n=5): 20.000000 ± 0.000000 Mbps
+  Adaptive relative change: +0.0000%
+  Interpretation: Unchanged
+
+TCP retransmissions
+  Baseline (n=5): 719.800000 ± 222.524605 count
+  Adaptive (n=5): 172.000000 ± 96.324971 count
+  Adaptive relative change: -76.1045%
+  Interpretation: Adaptive lower
+
+UDP receiver throughput
+  Baseline (n=5): 27.840000 ± 0.260768 Mbps
+  Adaptive (n=5): 35.000000 ± 0.000000 Mbps
+  Adaptive relative change: +25.7184%
+  Interpretation: Adaptive higher
+
+UDP packet loss
+  Baseline (n=5): 20.030153 ± 0.758259 %
+  Adaptive (n=5): 0.027084 ± 0.020551 %
+  Adaptive relative change: -99.8648%
+  Interpretation: Adaptive lower
+
+UDP jitter
+  Baseline (n=5): 0.557200 ± 0.192619 ms
+  Adaptive (n=5): 0.150200 ± 0.043471 ms
+  Adaptive relative change: -73.0438%
+  Interpretation: Adaptive lower
+
+========================================================
+DISRUPTION
+========================================================
+TCP throughput
+  Baseline (n=5): 20.000000 ± 0.000000 Mbps
+  Adaptive (n=5): 20.000000 ± 0.000000 Mbps
+  Adaptive relative change: +0.0000%
+  Interpretation: Unchanged
+
+TCP retransmissions
+  Baseline (n=5): 4726.800000 ± 539.039609 count
+  Adaptive (n=5): 37.200000 ± 50.484651 count
+  Adaptive relative change: -99.2130%
+  Interpretation: Adaptive lower
+
+ICMP packet loss
+  Baseline (n=5): 11.091136 ± 0.102222 %
+  Adaptive (n=5): 0.000000 ± 0.000000 %
+  Adaptive relative change: -100.0000%
+  Interpretation: Adaptive lower
+
+Average RTT
+  Baseline (n=5): 2.121200 ± 0.281777 ms
+  Adaptive (n=5): 2.459400 ± 0.089690 ms
+  Adaptive relative change: +15.9438%
+  Interpretation: Adaptive higher
+
+Full-period successive RTT variation
+  Baseline (n=5): 0.556853 ± 0.086366 ms
+  Adaptive (n=5): 0.635725 ± 0.066464 ms
+  Adaptive relative change: +14.1638%
+  Interpretation: Adaptive higher
+
+Link-down injection duration
+  Baseline (n=5): 20.491236 ± 0.211727 seconds
+  Adaptive (n=5): 20.363504 ± 0.014813 seconds
+  Adaptive relative change: -0.6233%
+  Interpretation: Descriptive only; not classified as improvement.
+
+Outage successive RTT variation
+  Baseline (n=0): N/A
+  Adaptive (n=5): 0.868006 ± 0.160825 ms
+  Adaptive relative change: N/A
+  Interpretation: Not comparable: Baseline has no valid RTT pairs during outage.
+
+========================================================
+CONTROLLER EVIDENCE
+========================================================
+Congestion: MBB migration confirmed in 3/5 Adaptive runs.
+Disruption: successful Adaptive failover evidence in 5/5 runs.
+
+METHODOLOGY NOTES
+- SD is sample standard deviation across run-level values.
+- ICMP loss and UDP datagram loss are separate metrics.
+- TCP retransmissions are not packet-loss percentage.
+- RTT is round-trip time.
+- Successive RTT variation is not automatically RFC-standardized jitter.
+- Baseline outage variation is N/A, not zero.
+- Link-down injection duration is descriptive, not convergence time.
+- Controller cleanup duration is not end-to-end network convergence.
+- Follow-up PCAP validation is separate from the 30 main runs.
+- No single combined performance score is calculated.
+

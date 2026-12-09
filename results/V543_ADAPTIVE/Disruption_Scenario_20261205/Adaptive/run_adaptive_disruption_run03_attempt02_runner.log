@@ -1,0 +1,56 @@
+========== ADAPTIVE DISRUPTION RUN03 PREFLIGHT ==========
+S1 eth1 = up
+S1 eth2 = up
+S2 eth1 = up
+S2 eth2 = up
+S3 eth1 = up
+S3 eth2 = up
+S4 eth1 = up
+S4 eth2 = up
+Controller PID: 52331
+OpenFlow established connections: 4
+Controller SHA256: 2e6067ec66ae9543a9e95351572e47d35d9d98ef02cdc471eda1ecb910ac5523
+TBF Path A/B: sesuai konfigurasi.
+Preflight berhasil.
+========== MULAI TRAFIK ==========
+TCP source port: 51070
+TCP forward path: A
+RULE:  cookie=0x0, duration=25.157s, table=0, n_packets=43500, n_bytes=65523453, idle_timeout=60, send_flow_rem priority=100,tcp,in_port=3,dl_src=02:42:32:26:0a:00,dl_dst=02:42:87:a9:be:00,nw_src=10.0.0.1,nw_dst=10.0.0.2,tp_src=51070,tp_dst=5201 actions=output:1
+RULE:  cookie=0x0, duration=25.206s, table=0, n_packets=43501, n_bytes=65523527, idle_timeout=60, send_flow_rem priority=100,tcp,in_port=1,dl_src=02:42:32:26:0a:00,dl_dst=02:42:87:a9:be:00,nw_src=10.0.0.1,nw_dst=10.0.0.2,tp_src=51070,tp_dst=5201 actions=output:2
+RULE:  cookie=0x0, duration=25.249s, table=0, n_packets=43501, n_bytes=65523527, idle_timeout=60, send_flow_rem priority=100,tcp,in_port=1,dl_src=02:42:32:26:0a:00,dl_dst=02:42:87:a9:be:00,nw_src=10.0.0.1,nw_dst=10.0.0.2,tp_src=51070,tp_dst=5201 actions=output:3
+TCP 5-tuple dan Path A terverifikasi.
+========== LINK DOWN S2 ETH2 ==========
+2026-12-05T15:32:31.233462622+0000
+Link down dipertahankan sekitar 20 detik.
+========== RESTORE PATH A ==========
+2026-12-05T15:32:51.617155003+0000
+========== MENUNGGU TCP DAN PING ==========
+
+========== FAILOVER EVIDENCE CHECK ==========
+LINK_FAILURE_DETECTED: ditemukan
+LINK_FAILOVER_COMPLETED: ditemukan
+PATH_A_RECOVERY_CONFIRMED: ditemukan
+
+========== TCP SUMMARY ==========
+[  5] local 10.0.0.1 port 51070 connected to 10.0.0.2 port 5201
+[  5]   0.00-180.00 sec   429 MBytes  20.0 Mbits/sec   92            sender
+[  5]   0.00-180.01 sec   429 MBytes  20.0 Mbits/sec                  receiver
+iperf Done.
+
+========== PING SUMMARY ==========
+[1796484905.237632] 64 bytes from 10.0.0.2: icmp_seq=891 ttl=64 time=2.47 ms
+[1796484905.447250] 64 bytes from 10.0.0.2: icmp_seq=892 ttl=64 time=2.13 ms
+[1796484905.653472] 64 bytes from 10.0.0.2: icmp_seq=893 ttl=64 time=2.85 ms
+[1796484905.856668] 64 bytes from 10.0.0.2: icmp_seq=894 ttl=64 time=2.16 ms
+
+--- 10.0.0.2 ping statistics ---
+894 packets transmitted, 894 received, 0% packet loss, time 179917ms
+rtt min/avg/max/mdev = 1.521/2.561/13.725/1.030 ms
+
+========== CHECKSUM ==========
+
+========== ADAPTIVE DISRUPTION RUN03 DATA CAPTURED ==========
+TCP exit code: 0
+Ping exit code: 0
+Output directory: /home/vboxuser/sdn-project/results/V543_ADAPTIVE/Disruption_Scenario_20261205/Adaptive
+Sat Dec  5 03:35:06 PM UTC 2026

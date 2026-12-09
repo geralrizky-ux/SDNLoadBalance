@@ -1,0 +1,57 @@
+========== VALIDASI RUNNER ==========
+Controller PID 33385 aktif; empat switch terhubung.
+S2 eth2 = up
+S4 eth1 = up
+S3 eth1 = up
+S3 eth2 = up
+S4 eth2 = up
+
+========== TBF SEBELUM ==========
+
+========== MULAI TRAFIK ==========
+Sat Dec  5 10:57:16 AM UTC 2026
+
+========== LINK DOWN S2 ETH2 ==========
+2026-12-05T10:57:41.719815776+0000
+Link ditahan DOWN selama total sekitar 20 detik.
+
+========== RESTORE PATH A ==========
+2026-12-05T10:58:02.100225478+0000
+
+========== MENUNGGU TCP DAN PING ==========
+TCP exit code: 0
+Ping exit code: 0
+
+========== TBF SESUDAH ==========
+
+========== TCP SUMMARY ==========
+[  5] local 10.0.0.1 port 38518 connected to 10.0.0.2 port 5201
+[  5]   0.00-180.00 sec   429 MBytes  20.0 Mbits/sec  4576            sender
+[  5]   0.00-180.01 sec   429 MBytes  20.0 Mbits/sec                  receiver
+iperf Done.
+
+========== PING SUMMARY ==========
+[1796468415.918276] 64 bytes from 10.0.0.2: icmp_seq=885 ttl=64 time=1.92 ms
+[1796468416.122395] 64 bytes from 10.0.0.2: icmp_seq=886 ttl=64 time=4.41 ms
+[1796468416.320828] 64 bytes from 10.0.0.2: icmp_seq=887 ttl=64 time=2.09 ms
+[1796468416.520771] 64 bytes from 10.0.0.2: icmp_seq=888 ttl=64 time=1.73 ms
+
+--- 10.0.0.2 ping statistics ---
+888 packets transmitted, 790 received, 11.036% packet loss, time 179948ms
+rtt min/avg/max/mdev = 1.328/2.223/17.953/1.066 ms
+
+========== CHECKSUM RUN02 ==========
+8e85824008329832808fbddc9ea9a52977ca377228e3e8f64557ffc50604ae4f  /home/vboxuser/sdn-project/results/V543_ADAPTIVE/Disruption_Scenario_20261205/Baseline/run_baseline_disruption_run02.sh
+05405323bd27b1c2004230d8db256d7f4262da4baec081459359c3104c842b58  /home/vboxuser/sdn-project/results/V543_ADAPTIVE/Disruption_Scenario_20261205/Baseline/disruption_baseline_run02_tcp.log
+0b468c61f285e39e05145de9ab877c50a505449d982f0136231497919d0104bd  /home/vboxuser/sdn-project/results/V543_ADAPTIVE/Disruption_Scenario_20261205/Baseline/disruption_baseline_run02_ping.log
+dc9e7ddfec1e59cab7fe29e1b8bdea2dfed325636035abd855f9124e612f8019  /home/vboxuser/sdn-project/results/V543_ADAPTIVE/Disruption_Scenario_20261205/Baseline/disruption_baseline_run02_flow_before.txt
+fa2d8166f01beb20d50efe404a7049a9dcb0cac5aa4e175771d273eae53d4f8e  /home/vboxuser/sdn-project/results/V543_ADAPTIVE/Disruption_Scenario_20261205/Baseline/disruption_baseline_run02_flow_during_down.txt
+11073f0eb75cd5dbe8187c4e958d3f752dbecb6ea9c35e1a2a398273d66fe50c  /home/vboxuser/sdn-project/results/V543_ADAPTIVE/Disruption_Scenario_20261205/Baseline/disruption_baseline_run02_flow_after.txt
+3d8fd079817199b6514fa944878a93474033903f1b1f906b0c11c75f3ca88478  /home/vboxuser/sdn-project/results/V543_ADAPTIVE/Disruption_Scenario_20261205/Baseline/disruption_baseline_run02_link_timeline.txt
+4e423ced7bea92b648da5cad1c618b592140a6af18a11883b750d5ba24e8f80a  /home/vboxuser/sdn-project/results/V543_ADAPTIVE/Disruption_Scenario_20261205/Baseline/disruption_baseline_run02_link_down_snapshot.txt
+1b509afff6cb37f3e77c688cb9d9540aaa31f72e47daa29b3022099b14ccde6e  /home/vboxuser/sdn-project/results/V543_ADAPTIVE/Disruption_Scenario_20261205/Baseline/disruption_baseline_run02_tc_before.txt
+ff978210eef10f222b79b7cfa2fb4824010b64ec87e0c3b3dd218ac940bcd628  /home/vboxuser/sdn-project/results/V543_ADAPTIVE/Disruption_Scenario_20261205/Baseline/disruption_baseline_run02_tc_after.txt
+5b7d7682cf9e215342046b20d5753350ca7163b14b571914fbf9cd0b6b1e9bd9  /home/vboxuser/sdn-project/results/V543_ADAPTIVE/Disruption_Scenario_20261205/Baseline/disruption_baseline_run02_controller_events.txt
+
+========== RUN02 SELESAI ==========
+Sat Dec  5 11:00:16 AM UTC 2026

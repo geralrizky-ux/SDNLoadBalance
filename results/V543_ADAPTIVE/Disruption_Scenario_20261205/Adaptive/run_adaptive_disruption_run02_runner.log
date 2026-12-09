@@ -1,0 +1,20 @@
+========== ADAPTIVE DISRUPTION RUN01 PREFLIGHT ==========
+S1 eth1 = up
+S1 eth2 = up
+S2 eth1 = up
+S2 eth2 = up
+S3 eth1 = up
+S3 eth2 = up
+S4 eth1 = up
+S4 eth2 = up
+Controller PID: 48065
+OpenFlow established connections: 4
+Controller SHA256: 2e6067ec66ae9543a9e95351572e47d35d9d98ef02cdc471eda1ecb910ac5523
+TBF Path A/B: sesuai konfigurasi.
+Preflight berhasil.
+========== MULAI TRAFIK ==========
+TCP source port: 48920
+TCP forward path: B
+ERROR: TCP tidak terbukti melewati Path A.
+Tidak melakukan injeksi gangguan.
+Bukti preflight disimpan di /home/vboxuser/sdn-project/results/V543_ADAPTIVE/Disruption_Scenario_20261205/Adaptive/preflight_rejected_adaptive_disruption_run02_150312

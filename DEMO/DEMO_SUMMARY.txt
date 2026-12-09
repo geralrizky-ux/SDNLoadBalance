@@ -1,0 +1,164 @@
+======================================================
+       SDN ADAPTIVE LOAD BALANCING - DEMO SUMMARY
+======================================================
+Tanggal rekap : Tue Dec  8 04:19:03 PM UTC 2026
+Direktori     : /home/vboxuser/sdn-project/DEMO
+
+
+======================================================
+SCENARIO: NORMAL
+======================================================
+
+FILE: monitor_20261208_161333.log
+----------------------------------------------
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+
+FILE: normal_20261208_161344.log
+----------------------------------------------
+[  5]   0.00-60.00  sec   143 MBytes  20.0 Mbits/sec   31            sender
+[  5]   0.00-60.00  sec   143 MBytes  20.0 Mbits/sec                  receiver
+
+======================================================
+SCENARIO: CONGESTION
+======================================================
+
+FILE: congestion_20261208_161737.log
+----------------------------------------------
+[UDP H3-H2] [ ID] Interval           Transfer     Bitrate         Total Datagrams
+[TCP H1-H2] [  5]   0.00-60.00  sec   143 MBytes  20.0 Mbits/sec  106            sender
+[TCP H1-H2] [  5]   0.00-60.01  sec   143 MBytes  20.0 Mbits/sec                  receiver
+[UDP H3-H2] [ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[UDP H3-H2] [  5]   0.00-55.00  sec   229 MBytes  35.0 Mbits/sec  0.000 ms  0/166185 (0%)  sender
+[UDP H3-H2] [  5]   0.00-55.02  sec   229 MBytes  35.0 Mbits/sec  0.353 ms  140/166185 (0.084%)  receiver
+=== DEMO FINISHED ===
+Finish: Tue Dec  8 04:18:40 PM UTC 2026
+TCP exit code: 0
+UDP exit code: 0
+
+FILE: monitor_20261208_161728.log
+----------------------------------------------
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+
+======================================================
+SCENARIO: LINK_FAILURE
+======================================================
+
+FILE: link_failure_20261208_161556.log
+----------------------------------------------
+S2 eth2 DOWN selama 20 detik.
+S2 eth2 UP kembali.
+[  5]   0.00-60.00  sec   143 MBytes  20.0 Mbits/sec   91            sender
+[  5]   0.00-60.00  sec   143 MBytes  20.0 Mbits/sec                  receiver
+=== LINK FAILURE DEMO FINISHED ===
+Finish: Tue Dec  8 04:16:57 PM UTC 2026
+TCP exit code: 0
+Link restoration: UP command successful
+
+FILE: monitor_20261208_161539.log
+----------------------------------------------
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+
+======================================================
+SCENARIO: RESTORE
+======================================================
+
+FILE: restore_20261208_160931.log
+----------------------------------------------
+=== TOPOLOGY RESTORATION ===
+Finish: Tue Dec  8 04:09:33 PM UTC 2026
+Restoration command: SUCCESS
+
+======================================================
+AKHIR REKAP DEMO
+======================================================
+Catatan:
+- Hasil ini merupakan data demonstrasi.
+- Tidak digabungkan dengan dataset resmi V5.4.3.
+- Kesimpulan harus didasarkan pada log dan bukti yang tersedia.

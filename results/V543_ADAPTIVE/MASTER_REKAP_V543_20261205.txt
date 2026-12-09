@@ -1,0 +1,193 @@
+MASTER RESEARCH RECAP
+SDN ADAPTIVE LOAD BALANCING V5.4.3
+Date: 2026-12-05
+
+==================================================
+1. EXPERIMENT DESIGN
+==================================================
+
+Methods:
+- Baseline: Static Path A
+- Proposed: Adaptive Load Balancing with MBB
+
+Topology:
+- H1-S1-S2-S4-H2: Path A
+- H1-S1-S3-S4-H2: Path B
+
+Controller:
+- Ryu
+- OpenFlow 1.3
+- V5.4.3
+- Source SHA256:
+  2e6067ec66ae9543a9e95351572e47d35d9d98ef02cdc471eda1ecb910ac5523
+
+Main design:
+- Normal: 5 Baseline + 5 Adaptive
+- Congestion: 5 Baseline + 5 Adaptive
+- Disruption: 5 Baseline + 5 Adaptive
+- Total: 30 main experimental repetitions
+
+==================================================
+2. NORMAL SCENARIO
+==================================================
+
+TCP throughput:
+Baseline 20.00 Mbps
+Adaptive 20.00 Mbps
+
+TCP retransmissions:
+Baseline mean 193.20, SD 136.136696
+Adaptive mean 12.40, SD 18.981570
+
+Retransmission reduction: 93.5818%
+
+Derived files:
+- normal_comparison_derived_20261205.csv
+- normal_comparison_statistics_20261205.txt
+- SHA256SUMS_DERIVED_20261205.txt
+
+Normal Run 04 Baseline:
+- Original incomplete log retained.
+- Run04 rerun used as completed measurement.
+
+==================================================
+3. CONGESTION SCENARIO
+==================================================
+
+TCP throughput:
+Baseline mean 20.00 Mbps
+Adaptive mean 20.00 Mbps
+
+TCP retransmissions:
+Baseline mean 719.80, SD 222.524605
+Adaptive mean 172.00, SD 96.324971
+
+Retransmission reduction: 76.1045%
+
+UDP receiver throughput:
+Baseline mean 27.84 Mbps, SD 0.260768
+Adaptive mean 35.00 Mbps, SD 0
+
+UDP loss:
+Baseline mean 20.030153%, SD 0.758259
+Adaptive mean 0.027084%, SD 0.020551
+
+Relative UDP loss reduction: 99.8648%
+
+UDP jitter:
+Baseline mean 0.557200 ms, SD 0.192619
+Adaptive mean 0.150200 ms, SD 0.043471
+
+UDP jitter reduction: 73.0438%
+
+Controller MBB:
+- Run01: confirmed
+- Run02: no migration; capacity guard events
+- Run03: confirmed
+- Run04: no migration; capacity guard events
+- Run05: confirmed
+
+MBB confirmed in 3 of 5 repetitions.
+
+Derived files:
+- congestion_comparison_derived_20261205.csv
+- congestion_comparison_statistics_20261205.txt
+- SHA256SUMS_DERIVED_20261205.txt
+
+==================================================
+4. DISRUPTION SCENARIO
+==================================================
+
+TCP retransmissions:
+Baseline mean 4726.8
+Adaptive mean 37.2
+
+Retransmission reduction: approximately 99.21%
+
+Ping packet loss:
+Baseline mean 11.09112%
+Adaptive mean 0%
+
+RTT average:
+Baseline mean 2.1212 ms
+Adaptive mean 2.4594 ms
+
+Full-period successive RTT variation:
+Baseline mean 0.556853 ms
+Adaptive mean 0.635725 ms
+
+Adaptive variation is approximately 14.16% higher.
+
+During outage:
+- Baseline: no valid RTT pairs; jitter N/A.
+- Adaptive: mean 0.868006 ms.
+
+Failover:
+- 5 of 5 Adaptive repetitions have successful
+  controller failover evidence.
+
+Important:
+Link-down injection duration is not convergence time.
+Controller MBB cleanup duration is not network
+end-to-end convergence time.
+
+==================================================
+5. ADDITIONAL VALIDATION EVIDENCE
+==================================================
+
+Location:
+Followup_Metrics_20261205/
+
+Artifacts:
+- ICMP validation PCAP
+- TCP validation PCAP
+- TCP validation metadata
+- Wireshark TCP Throughput graph PDF
+- Wireshark graph metadata
+- CPU and memory measurements
+- RTT validation
+- iPerf3 validation
+- SHA256SUMS_COMPLETE_20261205.txt
+
+TCP validation:
+- Flow: 10.0.0.1:56928 -> 10.0.0.2:5201
+- Total matching packets: 215196
+- Capture duration: 20.036547 seconds
+- Sender: 96.0 Mbps
+- Receiver: 95.5 Mbps
+- Retransmissions: 63
+
+These are additional validation tests, not part
+of the 30 main repetitions.
+
+==================================================
+6. METHODOLOGY NOTES
+==================================================
+
+- Report RTT as round-trip time.
+- The calculated successive RTT variation is not
+  automatically RFC-standardized IP packet jitter.
+- ICMP loss and UDP datagram loss are separate metrics.
+- TCP retransmissions are not packet loss percentage.
+- Traffic-control counters are cumulative.
+- Controller cleanup timing is not network convergence.
+- Do not combine non-equivalent metrics into a single
+  overall performance score without a justified method.
+
+==================================================
+7. DATA INTEGRITY
+==================================================
+
+- Normal original manifests verified.
+- Normal derived manifest verified.
+- Congestion per-run manifests verified.
+- Congestion derived manifest verified.
+- Disruption Baseline final manifest verified.
+- Disruption Baseline Run01 repair manifest verified.
+- Disruption Adaptive per-run manifests verified.
+- Follow-up metrics complete manifest verified.
+
+Original experiment logs and source controller must
+remain unchanged.
+
+END OF MASTER RECAP

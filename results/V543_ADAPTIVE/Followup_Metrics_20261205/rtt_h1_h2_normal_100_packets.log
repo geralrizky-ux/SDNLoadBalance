@@ -1,0 +1,113 @@
+=== PENGUKURAN RTT H1 -> H2 ===
+Tanggal dan waktu mulai:
+2026-12-05T00:31:44+00:00
+Sumber: H1 (10.0.0.1)
+Tujuan: H2 (10.0.0.2)
+Jumlah paket: 100
+PING 10.0.0.2 (10.0.0.2): 56 data bytes
+64 bytes from 10.0.0.2: seq=0 ttl=64 time=14.308 ms
+64 bytes from 10.0.0.2: seq=1 ttl=64 time=2.976 ms
+64 bytes from 10.0.0.2: seq=2 ttl=64 time=2.740 ms
+64 bytes from 10.0.0.2: seq=3 ttl=64 time=3.072 ms
+64 bytes from 10.0.0.2: seq=4 ttl=64 time=2.798 ms
+64 bytes from 10.0.0.2: seq=5 ttl=64 time=2.869 ms
+64 bytes from 10.0.0.2: seq=6 ttl=64 time=2.805 ms
+64 bytes from 10.0.0.2: seq=7 ttl=64 time=2.552 ms
+64 bytes from 10.0.0.2: seq=8 ttl=64 time=2.528 ms
+64 bytes from 10.0.0.2: seq=9 ttl=64 time=2.672 ms
+64 bytes from 10.0.0.2: seq=10 ttl=64 time=2.681 ms
+64 bytes from 10.0.0.2: seq=11 ttl=64 time=2.723 ms
+64 bytes from 10.0.0.2: seq=12 ttl=64 time=2.738 ms
+64 bytes from 10.0.0.2: seq=13 ttl=64 time=2.617 ms
+64 bytes from 10.0.0.2: seq=14 ttl=64 time=2.713 ms
+64 bytes from 10.0.0.2: seq=15 ttl=64 time=2.674 ms
+64 bytes from 10.0.0.2: seq=16 ttl=64 time=2.615 ms
+64 bytes from 10.0.0.2: seq=17 ttl=64 time=2.701 ms
+64 bytes from 10.0.0.2: seq=18 ttl=64 time=2.362 ms
+64 bytes from 10.0.0.2: seq=19 ttl=64 time=2.667 ms
+64 bytes from 10.0.0.2: seq=20 ttl=64 time=3.070 ms
+64 bytes from 10.0.0.2: seq=21 ttl=64 time=2.642 ms
+64 bytes from 10.0.0.2: seq=22 ttl=64 time=2.860 ms
+64 bytes from 10.0.0.2: seq=23 ttl=64 time=2.877 ms
+64 bytes from 10.0.0.2: seq=24 ttl=64 time=2.782 ms
+64 bytes from 10.0.0.2: seq=25 ttl=64 time=2.810 ms
+64 bytes from 10.0.0.2: seq=26 ttl=64 time=2.917 ms
+64 bytes from 10.0.0.2: seq=27 ttl=64 time=2.828 ms
+64 bytes from 10.0.0.2: seq=28 ttl=64 time=2.938 ms
+64 bytes from 10.0.0.2: seq=29 ttl=64 time=3.052 ms
+64 bytes from 10.0.0.2: seq=30 ttl=64 time=3.887 ms
+64 bytes from 10.0.0.2: seq=31 ttl=64 time=2.858 ms
+64 bytes from 10.0.0.2: seq=32 ttl=64 time=2.775 ms
+64 bytes from 10.0.0.2: seq=33 ttl=64 time=2.722 ms
+64 bytes from 10.0.0.2: seq=34 ttl=64 time=3.111 ms
+64 bytes from 10.0.0.2: seq=35 ttl=64 time=2.720 ms
+64 bytes from 10.0.0.2: seq=36 ttl=64 time=2.318 ms
+64 bytes from 10.0.0.2: seq=37 ttl=64 time=2.741 ms
+64 bytes from 10.0.0.2: seq=38 ttl=64 time=2.840 ms
+64 bytes from 10.0.0.2: seq=39 ttl=64 time=2.294 ms
+64 bytes from 10.0.0.2: seq=40 ttl=64 time=2.698 ms
+64 bytes from 10.0.0.2: seq=41 ttl=64 time=2.643 ms
+64 bytes from 10.0.0.2: seq=42 ttl=64 time=2.567 ms
+64 bytes from 10.0.0.2: seq=43 ttl=64 time=2.863 ms
+64 bytes from 10.0.0.2: seq=44 ttl=64 time=2.864 ms
+64 bytes from 10.0.0.2: seq=45 ttl=64 time=2.952 ms
+64 bytes from 10.0.0.2: seq=46 ttl=64 time=2.784 ms
+64 bytes from 10.0.0.2: seq=47 ttl=64 time=3.300 ms
+64 bytes from 10.0.0.2: seq=48 ttl=64 time=3.268 ms
+64 bytes from 10.0.0.2: seq=49 ttl=64 time=3.176 ms
+64 bytes from 10.0.0.2: seq=50 ttl=64 time=2.877 ms
+64 bytes from 10.0.0.2: seq=51 ttl=64 time=2.630 ms
+64 bytes from 10.0.0.2: seq=52 ttl=64 time=2.846 ms
+64 bytes from 10.0.0.2: seq=53 ttl=64 time=2.778 ms
+64 bytes from 10.0.0.2: seq=54 ttl=64 time=2.912 ms
+64 bytes from 10.0.0.2: seq=55 ttl=64 time=3.014 ms
+64 bytes from 10.0.0.2: seq=56 ttl=64 time=2.770 ms
+64 bytes from 10.0.0.2: seq=57 ttl=64 time=2.669 ms
+64 bytes from 10.0.0.2: seq=58 ttl=64 time=2.724 ms
+64 bytes from 10.0.0.2: seq=59 ttl=64 time=2.725 ms
+64 bytes from 10.0.0.2: seq=60 ttl=64 time=2.544 ms
+64 bytes from 10.0.0.2: seq=61 ttl=64 time=2.849 ms
+64 bytes from 10.0.0.2: seq=62 ttl=64 time=2.799 ms
+64 bytes from 10.0.0.2: seq=63 ttl=64 time=2.749 ms
+64 bytes from 10.0.0.2: seq=64 ttl=64 time=2.810 ms
+64 bytes from 10.0.0.2: seq=65 ttl=64 time=2.574 ms
+64 bytes from 10.0.0.2: seq=66 ttl=64 time=2.575 ms
+64 bytes from 10.0.0.2: seq=67 ttl=64 time=5.568 ms
+64 bytes from 10.0.0.2: seq=68 ttl=64 time=2.697 ms
+64 bytes from 10.0.0.2: seq=69 ttl=64 time=3.561 ms
+64 bytes from 10.0.0.2: seq=70 ttl=64 time=2.981 ms
+64 bytes from 10.0.0.2: seq=71 ttl=64 time=2.813 ms
+64 bytes from 10.0.0.2: seq=72 ttl=64 time=2.665 ms
+64 bytes from 10.0.0.2: seq=73 ttl=64 time=3.059 ms
+64 bytes from 10.0.0.2: seq=74 ttl=64 time=2.817 ms
+64 bytes from 10.0.0.2: seq=75 ttl=64 time=2.881 ms
+64 bytes from 10.0.0.2: seq=76 ttl=64 time=3.224 ms
+64 bytes from 10.0.0.2: seq=77 ttl=64 time=2.705 ms
+64 bytes from 10.0.0.2: seq=78 ttl=64 time=2.767 ms
+64 bytes from 10.0.0.2: seq=79 ttl=64 time=3.000 ms
+64 bytes from 10.0.0.2: seq=80 ttl=64 time=3.244 ms
+64 bytes from 10.0.0.2: seq=81 ttl=64 time=3.946 ms
+64 bytes from 10.0.0.2: seq=82 ttl=64 time=2.851 ms
+64 bytes from 10.0.0.2: seq=83 ttl=64 time=3.035 ms
+64 bytes from 10.0.0.2: seq=84 ttl=64 time=3.196 ms
+64 bytes from 10.0.0.2: seq=85 ttl=64 time=2.630 ms
+64 bytes from 10.0.0.2: seq=86 ttl=64 time=2.378 ms
+64 bytes from 10.0.0.2: seq=87 ttl=64 time=2.659 ms
+64 bytes from 10.0.0.2: seq=88 ttl=64 time=2.909 ms
+64 bytes from 10.0.0.2: seq=89 ttl=64 time=2.733 ms
+64 bytes from 10.0.0.2: seq=90 ttl=64 time=2.791 ms
+64 bytes from 10.0.0.2: seq=91 ttl=64 time=2.809 ms
+64 bytes from 10.0.0.2: seq=92 ttl=64 time=2.772 ms
+64 bytes from 10.0.0.2: seq=93 ttl=64 time=3.002 ms
+64 bytes from 10.0.0.2: seq=94 ttl=64 time=3.088 ms
+64 bytes from 10.0.0.2: seq=95 ttl=64 time=2.835 ms
+64 bytes from 10.0.0.2: seq=96 ttl=64 time=2.898 ms
+64 bytes from 10.0.0.2: seq=97 ttl=64 time=3.151 ms
+64 bytes from 10.0.0.2: seq=98 ttl=64 time=3.292 ms
+64 bytes from 10.0.0.2: seq=99 ttl=64 time=3.091 ms
+
+--- 10.0.0.2 ping statistics ---
+100 packets transmitted, 100 packets received, 0% packet loss
+round-trip min/avg/max = 2.294/2.988/14.308 ms
+Tanggal dan waktu selesai:
+2026-12-05T00:33:23+00:00

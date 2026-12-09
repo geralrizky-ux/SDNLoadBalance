@@ -1,0 +1,17 @@
+=== TOPOLOGY RESTORATION ===
+Start: Tue Dec  8 04:09:31 PM UTC 2026
+
+Perintah UP berhasil.
+18: eth2: <BROADCAST,MULTICAST,UP,LOWER_UP100> mtu 1500 qdisc tbf state UNKNOWN qlen 1000\    link/ether 02:42:39:f8:13:02 brd ff:ff:ff:ff:ff:ff
+PING 10.0.0.2 (10.0.0.2): 56 data bytes
+64 bytes from 10.0.0.2: seq=0 ttl=64 time=11.359 ms
+64 bytes from 10.0.0.2: seq=1 ttl=64 time=2.856 ms
+64 bytes from 10.0.0.2: seq=2 ttl=64 time=2.892 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 packets received, 0% packet loss
+round-trip min/avg/max = 2.856/5.702/11.359 ms
+Pemeriksaan ping selesai.
+
+Finish: Tue Dec  8 04:09:33 PM UTC 2026
+Restoration command: SUCCESS

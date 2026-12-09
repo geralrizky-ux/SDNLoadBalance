@@ -1,0 +1,2 @@
+Capturing on 'eth0'
+dumpcap: The file to which the capture would be saved ("results/V543_ADAPTIVE/Followup_Metrics_20261205/capture_h1_h2_icmp_validation_20261205.pcapng") could not be opened: Permission denied.

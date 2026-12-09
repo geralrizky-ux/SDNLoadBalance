@@ -1,0 +1,8 @@
+FLOW_PATH_PIN direction=forward path=A src=10.0.0.1 dst=10.0.0.2 proto=6 sport=51060 dport=5201
+FLOW_PATH_PIN direction=reverse path=B src=10.0.0.2 dst=10.0.0.1 proto=6 sport=5201 dport=51060
+PATH_MIGRATION direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=51060 dport=5201 old=A new=B old_util=99.9% new_util=0.0% old_score=1.000 new_score=0.014 wall_ns=1796464100291111769 mono_ns=37542296600436
+MBB_DOWNSTREAM_CONFIRMED direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=51060 dport=5201 dpids=[262393327782725, 68220292867908] wall_ns=1796464100300527451 mono_ns=37542306020679
+MBB_SOURCE_CONFIRMED direction=forward src=10.0.0.1 dst=10.0.0.2 proto=6 sport=51060 dport=5201 dpid=00005e8ad40ab841 wall_ns=1796464100304859902 mono_ns=37542310353001
+MBB_CLEANUP_QUEUED direction=forward reason=old_path_cleanup src=10.0.0.1 dst=10.0.0.2 proto=6 sport=51060 dport=5201
+MBB_CLEANUP_RETRY_CONFIRMED direction=forward reason=old_path_cleanup src=10.0.0.1 dst=10.0.0.2 proto=6 sport=51060 dport=5201 dpids=[117067465645124, 68220292867908] wall_ns=1796464100307938278 mono_ns=37542313431206
+MBB_CLEANUP_QUEUE_EMPTY src=10.0.0.1 dst=10.0.0.2 proto=6 sport=51060 dport=5201 wall_ns=1796464100307970466 mono_ns=37542313461323 migration_elapsed_ns=16860887

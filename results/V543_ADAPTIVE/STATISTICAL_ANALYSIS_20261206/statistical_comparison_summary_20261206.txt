@@ -1,0 +1,91 @@
+STATISTICAL ANALYSIS — SDN ADAPTIVE LOAD BALANCING V5.4.3
+Date: 6 December 2026
+Data: 30 main experimental observations across three scenarios.
+Groups: Baseline n=5 and Adaptive n=5 per scenario.
+
+METHODS
+1. Descriptive statistics: arithmetic mean and sample SD.
+2. Mean difference: Adaptive minus Baseline.
+3. Confidence interval: approximate 95% Welch two-sample t interval.
+4. Permutation test: exact two-sided permutation of the mean difference.
+5. Effect size: Cliff's delta.
+6. Multiplicity: Holm adjustment across the nine inferential comparisons.
+
+RESULTS
+Metric | Baseline mean ± SD | Adaptive mean ± SD
+Difference [95% Welch CI] | Cliff delta | Exact p | Holm p
+--------------------------------------------------------------------------------------------------------------
+Normal — TCP retransmissions (count)
+  Baseline: 193.200000 ± 136.136696; Adaptive: 12.400000 ± 18.981570
+  Difference: -180.800000; 95% CI [-348.982248, -12.617752]
+  Cliff delta: -1.0000; exact permutation p=0.00793651; Holm-adjusted p=0.07142857
+Congestion — TCP retransmissions (count)
+  Baseline: 719.800000 ± 222.524605; Adaptive: 172.000000 ± 96.324971
+  Difference: -547.800000; 95% CI [-819.794792, -275.805208]
+  Cliff delta: -1.0000; exact permutation p=0.00793651; Holm-adjusted p=0.07142857
+Congestion — UDP receiver throughput (Mbps)
+  Baseline: 27.840000 ± 0.260768; Adaptive: 35.000000 ± 0.000000
+  Difference: 7.160000; 95% CI [6.836214, 7.483786]
+  Cliff delta: 1.0000; exact permutation p=0.00793651; Holm-adjusted p=0.07142857
+Congestion — UDP packet loss (%)
+  Baseline: 20.030153 ± 0.758259; Adaptive: 0.027084 ± 0.020551
+  Difference: -20.003069; 95% CI [-20.944373, -19.061765]
+  Cliff delta: -1.0000; exact permutation p=0.00793651; Holm-adjusted p=0.07142857
+Congestion — UDP jitter (ms)
+  Baseline: 0.557200 ± 0.192619; Adaptive: 0.150200 ± 0.043471
+  Difference: -0.407000; 95% CI [-0.643518, -0.170482]
+  Cliff delta: -1.0000; exact permutation p=0.00793651; Holm-adjusted p=0.07142857
+Disruption — TCP retransmissions (count)
+  Baseline: 4726.800000 ± 539.039609; Adaptive: 37.200000 ± 50.484651
+  Difference: -4689.600000; 95% CI [-5357.289234, -4021.910766]
+  Cliff delta: -1.0000; exact permutation p=0.00793651; Holm-adjusted p=0.07142857
+Disruption — ICMP packet loss (%)
+  Baseline: 11.091136 ± 0.102222; Adaptive: 0.000000 ± 0.000000
+  Difference: -11.091136; 95% CI [-11.218062, -10.964210]
+  Cliff delta: -1.0000; exact permutation p=0.00793651; Holm-adjusted p=0.07142857
+Disruption — Average RTT (ms)
+  Baseline: 2.121200 ± 0.281777; Adaptive: 2.459400 ± 0.089690
+  Difference: 0.338200; 95% CI [-0.005997, 0.682397]
+  Cliff delta: 0.6800; exact permutation p=0.04761905; Holm-adjusted p=0.09523810
+Disruption — Full-period successive RTT variation (ms)
+  Baseline: 0.556853 ± 0.086366; Adaptive: 0.635725 ± 0.066464
+  Difference: 0.078872; 95% CI [-0.034812, 0.192556]
+  Cliff delta: 0.5200; exact permutation p=0.14285714; Holm-adjusted p=0.14285714
+
+INTERPRETATION
+- Negative mean differences mean the Adaptive mean is lower.
+- Positive mean differences mean the Adaptive mean is higher.
+- Cliff delta below zero means Adaptive values tend to be lower;
+  above zero means Adaptive values tend to be higher.
+- Cliff delta of -1 or +1 indicates complete separation of the
+  observed Adaptive and Baseline values.
+- No metric has Holm-adjusted exact p below 0.05 across these
+  nine comparisons.
+
+EXCLUDED FROM INFERENTIAL COMPARISON
+- TCP throughput: all five runs in each group are fixed at 20 Mbps
+  for the three scenarios; no within-group variation.
+- Transfer volume is constant within each scenario and method.
+- Link-down injection duration is a procedure marker, not a network
+  performance outcome.
+- Outage successive RTT variation lacks Baseline observations.
+
+LIMITATIONS
+1. Each group has only five observations.
+2. Groups are treated as independent because a matched-pair design
+   is not established in the available experiment records.
+3. The exact permutation test relies on exchangeability of the
+   observations under the null hypothesis.
+4. Welch confidence intervals are approximate and sensitive to
+   distributional assumptions with n=5.
+5. Holm correction controls family-wise error across the nine
+   tested metrics.
+6. These post-hoc analyses are exploratory, not a pre-registered
+   confirmatory statistical analysis.
+7. Statistical results do not replace the per-run controller and
+   MBB evidence.
+
+RECOMMENDED REPORTING
+Report the observed effect sizes and confidence intervals, show
+the Holm-adjusted p-values, and avoid claims of statistical
+significance at family-wise alpha=0.05.

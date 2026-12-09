@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<title>Congestion | UDP receiver throughput</title>
+<desc>Baseline and Adaptive bar chart showing mean and sample standard deviation, generated from the REV2 scenario comparison CSV.</desc>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#202938}
+.title{font-size:38px;font-weight:700}
+.subtitle{font-size:23px;fill:#455468}
+.tick{font-size:21px;fill:#4b5563}
+.category{font-size:27px;font-weight:600}
+.value{font-size:21px;font-weight:600}
+.note{font-size:19px;fill:#455468}
+.axis{stroke:#303846;stroke-width:2}
+.grid{stroke:#dce2e9;stroke-width:1.5}
+</style>
+<text x="800.0" y="70" text-anchor="middle" class="title">Congestion | UDP receiver throughput</text>
+<text x="800.0" y="112" text-anchor="middle" class="subtitle">Mean ± sample SD | Adaptive and Baseline | n = 5 per method</text>
+<text x="800.0" y="150" text-anchor="middle" class="subtitle">Adaptive vs Baseline change: +25.72%</text>
+<line x1="250" y1="700.00" x2="1500" y2="700.00" class="grid"/>
+<text x="228" y="707.00" text-anchor="end" class="tick">0.0</text>
+<line x1="250" y1="598.00" x2="1500" y2="598.00" class="grid"/>
+<text x="228" y="605.00" text-anchor="end" class="tick">8.8</text>
+<line x1="250" y1="496.00" x2="1500" y2="496.00" class="grid"/>
+<text x="228" y="503.00" text-anchor="end" class="tick">17.5</text>
+<line x1="250" y1="394.00" x2="1500" y2="394.00" class="grid"/>
+<text x="228" y="401.00" text-anchor="end" class="tick">26.2</text>
+<line x1="250" y1="292.00" x2="1500" y2="292.00" class="grid"/>
+<text x="228" y="299.00" text-anchor="end" class="tick">35.0</text>
+<line x1="250" y1="190.00" x2="1500" y2="190.00" class="grid"/>
+<text x="228" y="197.00" text-anchor="end" class="tick">43.8</text>
+<line x1="250" y1="190" x2="250" y2="700" class="axis"/>
+<line x1="250" y1="700" x2="1500" y2="700" class="axis"/>
+<text x="75" y="445.0" text-anchor="middle" class="category" transform="rotate(-90 75 445.0)">Mbps</text>
+<rect x="440.0" y="375.47" width="260" height="324.53" fill="#386A9B" rx="5"/>
+<line x1="570" y1="372.43" x2="570" y2="378.50" stroke="#202938" stroke-width="4"/>
+<line x1="546" y1="372.43" x2="594" y2="372.43" stroke="#202938" stroke-width="4"/>
+<line x1="546" y1="378.50" x2="594" y2="378.50" stroke="#202938" stroke-width="4"/>
+<text x="570" y="354.43" text-anchor="middle" class="value">27.84 ± 0.26</text>
+<text x="570" y="750" text-anchor="middle" class="category">Baseline</text>
+<text x="570" y="785" text-anchor="middle" class="tick">n = 5</text>
+<rect x="1050.0" y="292.00" width="260" height="408.00" fill="#D97835" rx="5"/>
+<line x1="1180" y1="292.00" x2="1180" y2="292.00" stroke="#202938" stroke-width="4"/>
+<line x1="1156" y1="292.00" x2="1204" y2="292.00" stroke="#202938" stroke-width="4"/>
+<line x1="1156" y1="292.00" x2="1204" y2="292.00" stroke="#202938" stroke-width="4"/>
+<text x="1180" y="274.00" text-anchor="middle" class="value">35.00 ± 0.00</text>
+<text x="1180" y="750" text-anchor="middle" class="category">Adaptive</text>
+<text x="1180" y="785" text-anchor="middle" class="tick">n = 5</text>
+<text x="800.0" y="835" text-anchor="middle" class="note">Figure 05 | Source: SCENARIO_COMPARISON_V543_REV2_20261205.csv</text>
+<text x="800.0" y="880" text-anchor="middle" class="note">Error bars show sample standard deviation (SD), not confidence intervals.</text>
+</svg>

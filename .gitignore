@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Runtime files
+*.pid
+
+# Large packet captures
+*.pcap
+
+# Temporary review archive
+DEMO_logs_review.zip
+
+# Backup files
+*.bak
+*.save
+*.tar.gz

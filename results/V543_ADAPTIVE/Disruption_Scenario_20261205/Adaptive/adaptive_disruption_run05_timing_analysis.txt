@@ -1,0 +1,48 @@
+ADAPTIVE DISRUPTION RUN05 - TIMING ANALYSIS
+
+TCP:
+Source port: 36860
+Destination port: 5201
+Throughput: 20.0 Mbps
+Transferred: 429 MB
+Retransmissions: 0
+Duration: 180 seconds
+
+PING:
+Transmitted: 894
+Received: 894
+Packet loss: 0%
+RTT minimum: 1.576 ms
+RTT average: 2.368 ms
+RTT maximum: 11.073 ms
+RTT mdev: 0.767 ms
+
+LINK:
+Link down: 2026-12-05T15:50:25.049005014+0000
+Link restored: 2026-12-05T15:50:45.401854934+0000
+Link-down duration: 20.352849920 seconds
+
+PING CONTINUITY:
+Replies before: 126
+Replies during: 101
+Replies after: 667
+Gap spanning link-down: 0.196903 seconds
+First reply after down marker: 0.101051 seconds
+Gap spanning restoration: 0.201981 seconds
+First reply after restore: 0.187260 seconds
+Maximum reply gap near outage: 0.260650 seconds
+Maximum RTT during link-down: 5.920 ms
+
+CONTROLLER:
+TCP 36860 cleanup offset from link-down marker: 0.034676110 seconds
+MBB cleanup confirmed.
+LINK_FAILOVER_COMPLETED path=B.
+PATH_A_RECOVERY_CONFIRMED.
+
+FLOW PATH:
+Before: Path A (S1-S2-S4)
+During: Path B (S1-S3-S4)
+After recovery: Path B (flow remains pinned)
+
+Note:
+Controller cleanup offset is not end-to-end network recovery time.

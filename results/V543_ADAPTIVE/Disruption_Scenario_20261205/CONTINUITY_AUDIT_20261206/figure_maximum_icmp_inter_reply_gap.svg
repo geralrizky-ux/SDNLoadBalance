@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<rect width="100%" height="100%" fill="white"/>
+<title>Maximum ICMP inter-reply gap</title>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#202938}
+.title{font-size:35px;font-weight:bold}
+.subtitle{font-size:22px;fill:#4b5563}
+.tick{font-size:20px;fill:#4b5563}
+.category{font-size:25px;font-weight:bold}
+.value{font-size:21px;font-weight:bold}
+.note{font-size:18px;fill:#4b5563}
+.grid{stroke:#dce2e9;stroke-width:1.5}
+.axis{stroke:#303846;stroke-width:2}
+</style>
+<text x="700.0" y="65" text-anchor="middle" class="title">Maximum ICMP inter-reply gap</text>
+<text x="700.0" y="108" text-anchor="middle" class="subtitle">Disruption scenario | Mean ± sample SD | n = 5 per method</text>
+<line x1="230" y1="650.00" x2="1260" y2="650.00" class="grid"/>
+<text x="210" y="657.00" text-anchor="end" class="tick">0.000</text>
+<line x1="230" y1="556.00" x2="1260" y2="556.00" class="grid"/>
+<text x="210" y="563.00" text-anchor="end" class="tick">4.934</text>
+<line x1="230" y1="462.00" x2="1260" y2="462.00" class="grid"/>
+<text x="210" y="469.00" text-anchor="end" class="tick">9.869</text>
+<line x1="230" y1="368.00" x2="1260" y2="368.00" class="grid"/>
+<text x="210" y="375.00" text-anchor="end" class="tick">14.803</text>
+<line x1="230" y1="274.00" x2="1260" y2="274.00" class="grid"/>
+<text x="210" y="281.00" text-anchor="end" class="tick">19.738</text>
+<line x1="230" y1="180.00" x2="1260" y2="180.00" class="grid"/>
+<text x="210" y="187.00" text-anchor="end" class="tick">24.672</text>
+<line x1="230" y1="180" x2="230" y2="650" class="axis"/>
+<line x1="230" y1="650" x2="1260" y2="650" class="axis"/>
+<text x="80" y="415.0" text-anchor="middle" font-size="24" transform="rotate(-90 80 415.0)">seconds</text>
+<rect x="410" y="256.22" width="240" height="393.78" rx="5" fill="#386A9B"/>
+<line x1="530" y1="251.69" x2="530" y2="260.74" stroke="#202938" stroke-width="4"/>
+<line x1="507" y1="251.69" x2="553" y2="251.69" stroke="#202938" stroke-width="4"/>
+<line x1="507" y1="260.74" x2="553" y2="260.74" stroke="#202938" stroke-width="4"/>
+<text x="530" y="233.69" text-anchor="middle" class="value">20.671 ± 0.238</text>
+<text x="530" y="710" text-anchor="middle" class="category">Baseline</text>
+<text x="530" y="745" text-anchor="middle" class="tick">n = 5</text>
+<rect x="890" y="645.64" width="240" height="4.36" rx="5" fill="#D97835"/>
+<line x1="1010" y1="645.13" x2="1010" y2="646.15" stroke="#202938" stroke-width="4"/>
+<line x1="987" y1="645.13" x2="1033" y2="645.13" stroke="#202938" stroke-width="4"/>
+<line x1="987" y1="646.15" x2="1033" y2="646.15" stroke="#202938" stroke-width="4"/>
+<text x="1010" y="627.13" text-anchor="middle" class="value">0.229 ± 0.027</text>
+<text x="1010" y="710" text-anchor="middle" class="category">Adaptive</text>
+<text x="1010" y="745" text-anchor="middle" class="tick">n = 5</text>
+<text x="700.0" y="805" text-anchor="middle" class="note">Observed ICMP response gap; this is not end-to-end recovery or convergence time.</text>
+<text x="700.0" y="845" text-anchor="middle" class="note">Source: disruption_ping_continuity_per_run_20261206.csv</text>
+</svg>

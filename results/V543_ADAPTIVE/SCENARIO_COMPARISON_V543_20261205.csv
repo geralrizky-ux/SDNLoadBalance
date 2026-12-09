@@ -1,0 +1,13 @@
+scenario,metric,unit,baseline_mean,baseline_sd,adaptive_mean,adaptive_sd,change_pct,change_type,interpretation
+Normal,TCP throughput,Mbps,20.0,0.0,20.0,0.0,0.0,unchanged,Throughput sama pada kedua metode.
+Normal,TCP retransmissions,count,193.2,136.136696,12.4,18.98157,93.5818,reduction,Retransmission Adaptive lebih rendah.
+Congestion,TCP throughput,Mbps,20.0,0.0,20.0,0.0,0.0,unchanged,Throughput sama pada kedua metode.
+Congestion,TCP retransmissions,count,719.8,222.524605,172.0,96.324971,76.1045,reduction,Retransmission Adaptive lebih rendah.
+Congestion,UDP receiver throughput,Mbps,27.84,0.260768,35.0,0.0,25.7184,increase,Throughput penerima UDP meningkat.
+Congestion,UDP packet loss,%,20.030153,0.758259,0.027084,0.020551,99.8648,relative reduction,Penurunan absolut sekitar 20.0031 percentage points.
+Congestion,UDP jitter,ms,0.5572,0.192619,0.1502,0.043471,73.0438,reduction,Jitter penerima UDP lebih rendah.
+Disruption,TCP retransmissions,count,4726.8,,37.2,,99.213,reduction,Rata-rata retransmission jauh lebih rendah; SD tidak dicantumkan di rekap yang tersedia.
+Disruption,ICMP packet loss,%,11.09112,,0.0,,100.0,reduction,Adaptive mencatat 0% loss; SD tidak dicantumkan di rekap yang tersedia.
+Disruption,Average RTT,ms,2.1212,,2.4594,,15.9438,increase,RTT Adaptive lebih tinggi; ini merupakan trade-off.
+Disruption,Full-period successive RTT variation,ms,0.556853,0.086366,0.635725,0.066464,14.1639,increase,Variasi RTT Adaptive lebih tinggi; bukan jitter RFC-standardized.
+Disruption,Outage successive RTT variation,ms,,,0.868006,0.160825,,not comparable,Baseline tidak memiliki pasangan RTT valid selama outage; N/A bukan nol.

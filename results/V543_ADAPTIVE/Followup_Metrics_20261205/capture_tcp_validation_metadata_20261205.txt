@@ -1,0 +1,29 @@
+TCP WIRESHARK CAPTURE VALIDATION
+Date: 2026-12-05
+Experiment category: Additional validation (not part of 30 main repetitions)
+
+PCAP:
+capture_h1_h2_tcp_validation_20261205.pcap
+
+Flow:
+10.0.0.1:56928 -> 10.0.0.2:5201
+Bidirectional TCP communication
+
+Packet statistics:
+H1 -> H2: 165250
+H2 -> H1: 49946
+Total matching packets: 215196
+
+Capture interval:
+First packet: 1796488299.862111
+Last packet: 1796488319.898658
+First-to-last duration: 20.036547 seconds
+
+iPerf3:
+Duration: 20 seconds
+Sender: 96.0 Mbps, 229 MB
+Receiver: 95.5 Mbps, 228 MB
+Retransmissions: 63
+
+PCAP SHA256:
+19825a5c53334afa0261de99f235ddbb84d285feaf2ef6bd320e8345253db5db

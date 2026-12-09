@@ -1,0 +1,3 @@
+scenario,metric,unit,baseline_n,baseline_mean,baseline_sd,adaptive_n,adaptive_mean,adaptive_sd,adaptive_vs_baseline_change_pct,interpretation
+Disruption - supplementary audit,Maximum ICMP inter-reply gap,seconds,5,20.671118000,0.237523481,5,0.228793200,0.026933625,-98.893175,"Adaptive lower; descriptive continuity metric, not convergence time."
+Disruption - supplementary audit,Successful ICMP responses during marker interval,count,5,0.000000000,0.000000000,5,101.200000000,0.447213595,,Adaptive maintained ICMP responses during the marker interval; percentage change is undefined because Baseline mean is zero.

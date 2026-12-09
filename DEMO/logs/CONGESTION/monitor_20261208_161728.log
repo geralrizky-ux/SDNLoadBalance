@@ -1,0 +1,7510 @@
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:17:28
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:17:30
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:17:32
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:17:35
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:17:37
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:17:39
+Path     : PATH B - S1 > S3 > S4
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+[S2]
+No matching forward flow
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:17:41
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=2641 bytes=3975431 output=1
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+sport=48872 packets=2642 bytes=3975505 output=2
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=2642 bytes=3975505 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:17:44
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=7009 bytes=10555175 output=1
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+sport=48872 packets=7010 bytes=10555249 output=2
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=7010 bytes=10555249 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:17:46
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=10084 bytes=15192629 output=1
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+sport=48872 packets=10071 bytes=15171507 output=2
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=10600 bytes=15973109 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:17:48
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=13028 bytes=19649845 output=1
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+sport=48872 packets=13018 bytes=19633265 output=2
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=12927 bytes=19496187 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:17:51
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=15938 bytes=24055585 output=1
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+sport=48872 packets=15921 bytes=24028407 output=2
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=15838 bytes=23903441 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:17:53
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=18872 bytes=28497661 output=1
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+sport=48872 packets=18866 bytes=28487137 output=2
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=18765 bytes=28334919 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:17:55
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=51260 packets=13 bytes=1381 output=2
+sport=51266 packets=104290 bytes=157091689 output=2
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=21198 bytes=32019225 output=1
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=51260 packets=7 bytes=799 output=2
+sport=51266 packets=86816 bytes=130772544 output=2
+sport=48872 packets=1 bytes=1514 output=2
+[S4]
+sport=51260 packets=7 bytes=799 output=3
+sport=51266 packets=86816 bytes=130772544 output=3
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=3 bytes=4542 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:17:58
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=31283 bytes=47278763 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=10328 bytes=15621176 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=10419 bytes=15758254 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:00
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=35651 bytes=53858507 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=13786 bytes=20830140 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=13877 bytes=20967218 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:03
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=40019 bytes=60438251 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=18154 bytes=27409884 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=18245 bytes=27546962 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:05
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=43477 bytes=65647215 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=22522 bytes=33989628 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=22613 bytes=34126706 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:07
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=47845 bytes=72226959 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=25980 bytes=39198592 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=26071 bytes=39335670 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:10
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=51303 bytes=77435923 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=30348 bytes=45778336 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=30412 bytes=45875232 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:12
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=55671 bytes=84015667 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=33806 bytes=50987300 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=33897 bytes=51124378 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:14
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=60039 bytes=90595411 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=38174 bytes=57567044 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=38265 bytes=57704122 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:16
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=63497 bytes=95804375 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=41632 bytes=62776008 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=41723 bytes=62913086 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:19
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=67865 bytes=102384119 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=46000 bytes=69355752 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=46091 bytes=69492830 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:21
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=71323 bytes=107593083 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=50368 bytes=75935496 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=50368 bytes=75935496 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:23
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=75703 bytes=114190995 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=53845 bytes=81172530 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=53896 bytes=81249744 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:26
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=79168 bytes=119409861 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=58213 bytes=87752274 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=58213 bytes=87752274 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:28
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=83445 bytes=125852527 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=61671 bytes=92961238 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=61671 bytes=92961238 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:30
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=86994 bytes=131198569 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=66000 bytes=99482632 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=66039 bytes=99540982 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:32
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=91271 bytes=137641235 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=69497 bytes=104749946 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=69497 bytes=104749946 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:35
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=95639 bytes=144220979 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=73781 bytes=111203210 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=73865 bytes=111329690 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:37
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=99097 bytes=149429943 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=77323 bytes=116538654 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=77323 bytes=116538654 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:39
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=7 bytes=648 output=1
+sport=48872 packets=103465 bytes=156009687 output=2
+[S2]
+sport=48860 packets=7 bytes=648 output=2
+[S3]
+sport=48872 packets=81667 bytes=123082758 output=2
+[S4]
+sport=48860 packets=8 bytes=722 output=3
+sport=48872 packets=81691 bytes=123118398 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:42
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:44
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:46
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:48
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:51
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:53
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:55
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:18:57
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:00
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:02
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:04
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:06
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:08
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:11
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:13
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:15
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:17
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:19
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:22
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:24
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:26
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:28
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:30
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:33
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:35
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:37
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:39
+Path     : MULTIPLE PATHS - CHECK FLOWS
+S2 eth2  : UP
+Path A flow at S2: YES
+Path B flow at S3: YES
+
+[S1]
+sport=48860 packets=15 bytes=1513 output=1
+sport=48872 packets=104195 bytes=157106443 output=2
+[S2]
+sport=48860 packets=15 bytes=1513 output=2
+[S3]
+sport=48872 packets=82421 bytes=124215154 output=2
+[S4]
+sport=48860 packets=16 bytes=1587 output=3
+sport=48872 packets=82421 bytes=124215154 output=3
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:42
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:44
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:46
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:48
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:50
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:53
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:55
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:57
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:19:59
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:02
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:04
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:06
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:08
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:10
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:13
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:15
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:17
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:19
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:21
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:24
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:26
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:28
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:30
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:33
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:35
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:37
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:39
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:42
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:44
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:46
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:48
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:51
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:53
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:55
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:57
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:20:59
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:02
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:04
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:06
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:08
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:11
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:13
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:15
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:17
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:20
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:22
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:24
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:26
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:29
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:31
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:33
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:35
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:37
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:40
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:42
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:44
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:46
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:49
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:51
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:53
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:55
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:21:58
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:00
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:02
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:04
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:06
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:09
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:11
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:13
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:15
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:18
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:20
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:22
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:24
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:27
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:29
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:31
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:33
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:36
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:38
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:40
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:43
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:45
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:47
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:49
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:52
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:54
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:56
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:22:58
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:01
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:03
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:05
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:07
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:10
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:12
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:14
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:16
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:19
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:21
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:23
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:25
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:28
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:30
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:32
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:35
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:37
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:39
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:42
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:44
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:46
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:48
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:51
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:53
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:55
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:23:57
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:00
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:02
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:04
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:06
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:09
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:11
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:13
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:15
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:18
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:20
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:22
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:24
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:26
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:29
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:31
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:33
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:35
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:37
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:40
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:42
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:44
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:46
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:49
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:51
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:53
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:55
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:24:57
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:00
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:02
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:04
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:06
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:08
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:11
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:13
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:15
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:17
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:19
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:22
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:24
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:26
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:28
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:31
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:33
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:35
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:37
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:40
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:42
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:44
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:46
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:49
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:51
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:53
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:55
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:25:58
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:00
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:02
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:05
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:07
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:09
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:12
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:14
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:16
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:18
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:21
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:23
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:25
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:28
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:30
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:32
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:34
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:37
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:39
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:41
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:44
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:46
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:48
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:51
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:53
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:55
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:57
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:26:59
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:02
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:04
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:06
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:08
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:11
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:13
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:15
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:17
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:20
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:22
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:24
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:26
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:29
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:31
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:33
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:35
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:38
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:40
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:42
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:44
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:47
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:49
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:51
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:53
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:56
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:27:58
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:00
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:03
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:05
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:07
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:09
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:12
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:14
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:16
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:18
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:21
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:23
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:25
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:27
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:30
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:32
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:34
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:36
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:39
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:41
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:43
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:45
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:48
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:50
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:52
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:55
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:57
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:28:59
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:01
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:04
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:06
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:08
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:10
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:13
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:15
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:17
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:19
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:22
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:24
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:26
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:28
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:31
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:33
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:35
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:37
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:40
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:42
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:44
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:46
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:49
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:51
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:53
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:55
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:29:58
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:00
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:02
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:05
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:07
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:09
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:11
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:13
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:16
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:18
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:20
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:22
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:25
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:27
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:29
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:31
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:33
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:36
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:38
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:40
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:42
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:44
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:47
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:49
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:51
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:53
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:55
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:30:58
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:00
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:02
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:04
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:06
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:09
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:11
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:13
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:15
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:17
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:20
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:22
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:24
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:26
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:28
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:31
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:33
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:35
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:37
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:39
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:42
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:44
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:46
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:48
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:50
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:53
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:55
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:57
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:31:59
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:32:02
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:32:04
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:32:06
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:32:08
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:32:10
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : UP
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:32:13
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:32:15
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:32:17
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:32:19
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:32:21
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:32:24
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:32:26
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:32:28
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:32:30
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:32:32
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:32:34
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:32:36
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:32:38
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
+======================================================
+SDN ADAPTIVE LOAD BALANCING DEMO MONITOR
+Scenario : CONGESTION
+Waktu    : 2026-12-08 16:32:40
+Path     : IDLE - NO ACTIVE TCP FLOW
+S2 eth2  : DOWN / UNAVAILABLE
+Path A flow at S2: NO
+Path B flow at S3: NO
+
+[S1]
+No matching forward flow
+[S2]
+No matching forward flow
+[S3]
+No matching forward flow
+[S4]
+No matching forward flow
+
